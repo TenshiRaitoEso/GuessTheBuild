@@ -27,3 +27,10 @@ table{width:100%;border-collapse:collapse}th,td{padding:6px;text-align:left;bord
 .tile.good{border:3px solid var(--rar);box-shadow:0 0 0 3px var(--ok),0 0 14px var(--ok)}
 .tile.bad{border:3px solid var(--rar);box-shadow:0 0 0 3px var(--ko)}
 button.tile:not(:disabled):hover{filter:brightness(1.25);transform:translateY(-2px)}
+
+/* v8 : classement dans une colonne à droite */
+main{max-width:1360px}
+.page{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:20px;align-items:start}
+#lbCard{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+#lbCard h2{margin-top:0}.xtra{display:none}#lbCard th,#lbCard td{padding:6px 4px}
+@media(max-width:980px){.page{grid-template-columns:1fr}#lbCard{position:static;max-height:none}}

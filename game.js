@@ -122,8 +122,8 @@ async function loadLeaderboard() {
   if (REMOTE) try { rows.push(...await rpc("leaderboard", {})); setStatus(""); } catch (e) { failed = true; setStatus(e.message); }
   rows.sort((a, b) => b[key] - a[key] || b.total_score - a.total_score);
   tb.replaceChildren(...rows.map((p, i) => { const tr = document.createElement("tr"); if (!p.verified && p.username.toLowerCase() === me) tr.className = "me";
-    [i + 1, (p.verified ? "✔ " : "") + p.username, p.total_score, p.best_score, p.games, p.answered ? Math.round(100 * p.correct / p.answered) + " %" : "–", p.best_streak].forEach(v => { const td = document.createElement("td"); td.textContent = v; tr.append(td); }); return tr; }));
-  if (!rows.length) tb.innerHTML = `<tr><td colspan="7" class="muted">${failed ? "Classement indisponible." : "Aucun score pour l'instant."}</td></tr>`;
+    [i + 1, (p.verified ? "✔ " : "") + p.username, p.total_score, p.best_score, p.games, p.answered ? Math.round(100 * p.correct / p.answered) + " %" : "–", p.best_streak].forEach((v, k) => { const td = document.createElement("td"); td.textContent = v; if (k >= 4) td.className = "xtra"; tr.append(td); }); tr.title = `${p.games} parties • précision ${p.answered ? Math.round(100 * p.correct / p.answered) : 0} % • meilleure série ${p.best_streak}`; return tr; }));
+  if (!rows.length) tb.innerHTML = `<tr><td colspan="4" class="muted">${failed ? "Classement indisponible." : "Aucun score pour l'instant."}</td></tr>`;
 }
 $("sortBy").onchange = loadLeaderboard;
 
