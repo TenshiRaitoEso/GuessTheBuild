@@ -12,3 +12,4 @@ button{padding:8px 16px;background:var(--gold);color:#111;border:0;border-radius
 button.tile{cursor:pointer}button.tile:disabled{cursor:default}.tile.good{border:3px solid var(--ok)}.tile.bad{border:3px solid var(--ko)}
 #feedback{margin:12px 0;font-weight:700;min-height:1.4em}.row{display:flex;gap:8px}.pos{color:var(--ok)}.neg{color:var(--ko)}#stats div{margin-bottom:6px}
 table{width:100%;border-collapse:collapse}th,td{padding:6px;text-align:left;border-bottom:1px solid #333}tr.me{background:#2a2410}
+#user{display:flex;gap:8px;align-items:center;font-size:13px}select{background:#111;color:#eee;border:1px solid var(--b);border-radius:4px;padding:4px}

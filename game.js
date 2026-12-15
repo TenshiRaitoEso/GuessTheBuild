@@ -1,7 +1,42 @@
 "use strict";
 const $ = id => document.getElementById(id), C = GuesserCore;
 const STAT_ORDER = ["Vitality","BulletResistance","MovementSpeed","RunningSpeed","CarryWeight","StaminaRegen","Heal Effectiveness","Radiation","Stamina","HealthRegen","Laceration protection","Explosion protection","Radiation protection","Thermal protection","Bio protection","Psy protection","Bleeding protection","Temperature","Bioinfection","Psy-emission","Resistance electricity","Resistance fire","Resistance chemical","PeriodicHealing","Frost","Bleeding","ReactBurns","ReactCheBurn","ReactElec","ReactLac"];
-let data, g = null;
+const CFG = window.GUESSER_CONFIG || {}, REMOTE = !!(CFG.SUPABASE_URL && CFG.SUPABASE_ANON_KEY);
+let data, g = null, user = null;
+try { user = JSON.parse(localStorage.getItem("guesser_user")); } catch (e) {}
+const hash = async (u, p) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`guesser:${u.toLowerCase()}:${p}`)))].map(b => b.toString(16).padStart(2, "0")).join("");
+function showUser(s) {
+  $("login").hidden = !REMOTE || !!user; const box = $("user"); box.replaceChildren(); if (!user) return;
+  const sp = document.createElement("span"); sp.textContent = `👤 ${user.name}` + (s ? ` · Total : ${s.total_score} · Record : ${s.best_score} · ${s.games} parties` : "");
+  const b = document.createElement("button"); b.className = "ghost"; b.textContent = "Déconnexion";
+  b.onclick = () => { user = null; localStorage.removeItem("guesser_user"); showUser(); loadLeaderboard(); }; box.append(sp, b);
+}
+async function saveGame() {
+  const msg = $("saveMsg");
+  if (!user) { g.pending = true; msg.className = "muted"; msg.textContent = "Connecte-toi (en haut de la page) pour ajouter cette partie à ton score total."; $("login").scrollIntoView?.(); return; }
+  msg.className = "muted"; msg.textContent = "Enregistrement…";
+  try {
+    const s = await rpc("submit_game", {p_user: user.name, p_hash: user.hash, p_results: g.bits}); g.pending = false;
+    msg.className = "pos"; msg.textContent = `✔ Partie enregistrée (+${s.score}). Score total : ${s.total_score}.`; showUser(s); loadLeaderboard();
+  } catch (e) {
+    msg.className = "err"; msg.textContent = e.message;
+    if (/Authentification|Mot de passe/.test(e.message)) { user = null; localStorage.removeItem("guesser_user"); g.pending = true; showUser(); }
+  }
+}
+$("loginBtn").onclick = async () => {
+  const u = $("u").value.trim(), p = $("p").value, err = $("loginErr"); err.textContent = "";
+  if (!/^[A-Za-z0-9_-]{3,20}$/.test(u)) return err.textContent = "Pseudo : 3 à 20 caractères (lettres sans accent, chiffres, - ou _).";
+  if (p.length < 4) return err.textContent = "Mot de passe : 4 caractères minimum.";
+  try {
+    const h = await hash(u, p), s = await rpc("join_or_login", {p_user: u, p_hash: h});
+    user = {name: s.username, hash: h}; localStorage.setItem("guesser_user", JSON.stringify(user)); $("p").value = "";
+    showUser(s); loadLeaderboard(); if (g && g.pending) saveGame();
+  } catch (e) { err.textContent = e.message; }
+};
+async function rpc(name, body) {
+  const r = await fetch(`${CFG.SUPABASE_URL}/rest/v1/rpc/${name}`, {method: "POST", headers: {"Content-Type": "application/json", apikey: CFG.SUPABASE_ANON_KEY, Authorization: "Bearer " + CFG.SUPABASE_ANON_KEY}, body: JSON.stringify(body)});
+  const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.message || "Erreur serveur"); return j;
+}
 
 function repo() {
   const c = (window.GUESSER_CONFIG || {}).GITHUB_REPO; if (c) return c;
@@ -36,7 +71,7 @@ function render(picked) {
 function answer(i) {
   const r = g.round; if (r.done) return;
   const before = g.s.score, ok = i === "-" ? false : r.choices[i].Id === r.build[r.hidden].Id;
-  r.done = true; g.answers.push(i); C.applyAnswer(g.s, ok);
+  r.done = true; g.answers.push(i); g.bits += ok ? "1" : "0"; C.applyAnswer(g.s, ok);
   const fb = $("feedback"), name = r.build[r.hidden].Name;
   if (ok) { fb.className = "pos"; fb.textContent = `✔ Correct ! C'était ${name} (+${g.s.score - before})`; }
   else { fb.className = i === "-" ? "muted" : "neg"; fb.textContent = i === "-" ? `C'était ${name}.` : `✘ Raté — l'artefact manquant était ${name}.`; }
@@ -47,13 +82,14 @@ $("next").onclick = () => { if (g.n >= C.ROUNDS) return finish(); g.n++; $("feed
 
 function startGame() {
   const seed = crypto.getRandomValues(new Uint32Array(1))[0], game = C.createGame(seed, data);
-  g = {seed, game, n: 1, s: C.newState(), answers: [], round: game.nextRound()};
+  g = {seed, game, n: 1, s: C.newState(), answers: [], bits: "", round: game.nextRound()};
   $("start").hidden = $("end").hidden = true; $("game").hidden = false; $("feedback").textContent = ""; render();
 }
 
 function finish() {
   $("game").hidden = true; $("end").hidden = false;
   const s = g.s; $("result").textContent = `Score : ${s.score} — ${s.correct}/${C.ROUNDS} bonnes réponses, meilleure série ${s.best}.`;
+  $("saveMsg").textContent = ""; if (REMOTE) saveGame();
   const body = "Ne modifie pas ce message, il est vérifié automatiquement.\n\n```json\n" + JSON.stringify({seed: g.seed, a: g.answers.join(",")}) + "\n```";
   const r = repo(), a = $("submit");
   a.hidden = !r; $("noRepo").hidden = !!r;
@@ -62,20 +98,21 @@ function finish() {
 $("again").onclick = startGame; $("startBtn").onclick = startGame;
 
 async function loadLeaderboard() {
-  const tb = document.querySelector("#lb tbody");
-  try {
-    const lb = await (await fetch("leaderboard.json?t=" + Date.now())).json();
-    const rows = Object.values(lb.players).sort((a, b) => b.best_score - a.best_score);
-    tb.replaceChildren(...rows.map((p, i) => { const tr = document.createElement("tr");
-      [i + 1, p.username, p.best_score, p.games, p.answered ? Math.round(100 * p.correct / p.answered) + " %" : "–", p.best_streak].forEach(v => { const td = document.createElement("td"); td.textContent = v; tr.append(td); }); return tr; }));
-    if (!rows.length) tb.innerHTML = '<tr><td colspan="6" class="muted">Aucun score pour l\'instant.</td></tr>';
-  } catch (e) { tb.innerHTML = '<tr><td colspan="6">Classement indisponible.</td></tr>'; }
+  const tb = document.querySelector("#lb tbody"), me = user ? user.name.toLowerCase() : "", key = $("sortBy").value;
+  let rows = [], failed = false;
+  try { const lb = await (await fetch("leaderboard.json?t=" + Date.now())).json(); rows.push(...Object.values(lb.players).map(p => ({...p, total_score: p.total_score ?? p.best_score, verified: true}))); } catch (e) { failed = !REMOTE; }
+  if (REMOTE) try { rows.push(...await rpc("leaderboard", {})); } catch (e) { failed = true; }
+  rows.sort((a, b) => b[key] - a[key] || b.total_score - a.total_score);
+  tb.replaceChildren(...rows.map((p, i) => { const tr = document.createElement("tr"); if (!p.verified && p.username.toLowerCase() === me) tr.className = "me";
+    [i + 1, (p.verified ? "✔ " : "") + p.username, p.total_score, p.best_score, p.games, p.answered ? Math.round(100 * p.correct / p.answered) + " %" : "–", p.best_streak].forEach(v => { const td = document.createElement("td"); td.textContent = v; tr.append(td); }); return tr; }));
+  if (!rows.length) tb.innerHTML = `<tr><td colspan="7" class="muted">${failed ? "Classement indisponible." : "Aucun score pour l'instant."}</td></tr>`;
 }
+$("sortBy").onchange = loadLeaderboard;
 
 (async () => {
   try {
     const [a, c] = await Promise.all(["data/artifacts.json", "data/containers.json"].map(f => fetch(f).then(r => { if (!r.ok) throw new Error(f + " : HTTP " + r.status); return r.json(); })));
     data = C.prepare(a, c); $("startBtn").disabled = false; $("startBtn").textContent = "Jouer";
   } catch (e) { $("startBtn").textContent = "Indisponible"; $("loadErr").textContent = "Données non chargées (" + e.message + "). Ouvre la page via GitHub Pages ou un serveur web, pas en double-cliquant sur index.html."; }
-  loadLeaderboard();
+  showUser(); loadLeaderboard();
 })();

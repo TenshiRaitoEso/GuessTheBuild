@@ -1,2 +1,7 @@
-// Facultatif : "utilisateur/depot". Détecté automatiquement sur une page *.github.io.
-window.GUESSER_CONFIG = { GITHUB_REPO: "" };
+// Classement par pseudo (sans compte GitHub) : renseigne ces 2 valeurs après avoir créé un projet Supabase gratuit (voir README).
+// Vides => seule la publication via GitHub (score vérifié) est proposée.
+window.GUESSER_CONFIG = {
+  GITHUB_REPO: "",        // "utilisateur/depot" - détecté automatiquement sur *.github.io
+  SUPABASE_URL: "",       // ex: https://xxxx.supabase.co
+  SUPABASE_ANON_KEY: ""   // clé "anon public"
+};

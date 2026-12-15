@@ -1,9 +1,14 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Artifact Guesser</title><link rel="stylesheet" href="style.css?v=3"></head>
-<body><header><h1>Artifact Guesser</h1></header>
+<title>Artifact Guesser</title><link rel="stylesheet" href="style.css?v=5"></head>
+<body><header><h1>Artifact Guesser</h1><div id="user"></div></header>
 <main>
+<section id="login" class="card" hidden><h2>Connexion</h2>
+  <p class="muted">Pseudo + mot de passe : le compte est créé à la première connexion, et tes points s'additionnent sur toutes tes parties.</p>
+  <input id="u" maxlength="20" placeholder="Pseudo (3-20 caractères)" autocomplete="username">
+  <input id="p" type="password" placeholder="Mot de passe (4 min.)" autocomplete="current-password">
+  <button id="loginBtn">Se connecter</button><div id="loginErr" class="err"></div></section>
 <section id="start" class="card"><h2>Devine l'artefact manquant</h2>
   <p class="muted">10 manches. Ton score est publié sur le classement via GitHub (compte GitHub requis pour apparaître).</p>
   <button id="startBtn" disabled>Chargement…</button><p id="loadErr" class="err"></p></section>
@@ -19,8 +24,10 @@
   </div>
 </section>
 <section id="end" class="card" hidden><h2>Partie terminée</h2><p id="result"></p>
+  <p id="saveMsg"></p>
+  <h3>Ou avec ton compte GitHub (score vérifié ✔)</h3>
   <p><a id="submit" target="_blank" rel="noopener"><button>Publier mon score sur le classement</button></a><code id="noRepo" hidden>Renseigne GITHUB_REPO dans config.js pour activer la publication.</code></p>
   <p class="muted">Une page GitHub s'ouvre avec ton score pré-rempli : clique sur « Submit new issue ». Le score est revérifié automatiquement puis le classement se met à jour en ~1 minute.</p>
   <button id="again" class="ghost">Rejouer</button></section>
-<section class="card"><h2>Classement</h2><table id="lb"><thead><tr><th>#</th><th>Joueur</th><th>Meilleur score</th><th>Parties</th><th>Précision</th><th>Meilleure série</th></tr></thead><tbody></tbody></table></section>
-</main><script src="config.js?v=3"></script><script src="core.js?v=3"></script><script src="game.js?v=3"></script></body></html>
+<section class="card"><h2>Classement</h2><label class="muted">Trier par <select id="sortBy"><option value="total_score">Score total</option><option value="best_score">Meilleure partie</option></select></label><table id="lb"><thead><tr><th>#</th><th>Joueur</th><th>Score total</th><th>Meilleure partie</th><th>Parties</th><th>Précision</th><th>Meilleure série</th></tr></thead><tbody></tbody></table></section>
+</main><script src="config.js?v=5"></script><script src="core.js?v=5"></script><script src="game.js?v=5"></script></body></html>
