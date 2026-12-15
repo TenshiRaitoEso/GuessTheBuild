@@ -1,0 +1,37 @@
+name: leaderboard
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency: leaderboard
+jobs:
+  score:
+    if: startsWith(github.event.issue.title, '[score]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Vérifier la partie
+        id: verify
+        continue-on-error: true
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: node .github/scripts/process-score.js
+      - name: Publier le classement
+        if: steps.verify.outcome == 'success'
+        run: |
+          git config user.name "leaderboard-bot"
+          git config user.email "leaderboard-bot@users.noreply.github.com"
+          git add docs/leaderboard.json
+          git commit -m "Classement : score de ${{ github.event.issue.user.login }}" || true
+          git push
+      - name: Répondre et fermer l'issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body-file result.txt
+          gh issue close ${{ github.event.issue.number }} --repo ${{ github.repository }}
