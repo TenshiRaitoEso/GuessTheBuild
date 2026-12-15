@@ -26,7 +26,7 @@ jobs:
         run: |
           git config user.name "leaderboard-bot"
           git config user.email "leaderboard-bot@users.noreply.github.com"
-          git add docs/leaderboard.json
+          git add -- '*leaderboard.json'
           git commit -m "Classement : score de ${{ github.event.issue.user.login }}" || true
           git push
       - name: Répondre et fermer l'issue

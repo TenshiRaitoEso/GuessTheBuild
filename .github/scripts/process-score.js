@@ -1,7 +1,9 @@
 // Lancé par l'Action : rejoue la partie soumise dans l'issue et met à jour docs/leaderboard.json.
 const fs = require("fs"), path = require("path");
-const core = require("../../docs/core.js");
-const docs = path.join(__dirname, "../../docs");
+// Le site est dans docs/ (recommandé) ou directement à la racine du dépôt.
+const root = path.join(__dirname, "../..");
+const docs = fs.existsSync(path.join(root, "docs", "core.js")) ? path.join(root, "docs") : root;
+const core = require(path.join(docs, "core.js"));
 const out = msg => { fs.writeFileSync("result.txt", msg); console.log(msg); };
 try {
   const user = process.env.ISSUE_USER; if (!user) throw new Error("auteur inconnu");
