@@ -14,8 +14,8 @@ try {
   const lb = JSON.parse(fs.readFileSync(lbPath, "utf8"));
   if (lb.seeds.includes(sub.seed)) throw new Error("cette partie (graine) a déjà été soumise");
   const s = core.verify(sub.seed, answers, data);
-  const p = lb.players[user.toLowerCase()] ||= {username: user, best_score: 0, games: 0, correct: 0, answered: 0, best_streak: 0};
-  p.username = user; p.best_score = Math.max(p.best_score, s.score); p.games++; p.correct += s.correct; p.answered += s.answered; p.best_streak = Math.max(p.best_streak, s.best);
+  const p = lb.players[user.toLowerCase()] ||= {username: user, total_score: 0, best_score: 0, games: 0, correct: 0, answered: 0, best_streak: 0};
+  p.username = user; p.total_score = (p.total_score ?? 0) + s.score; p.best_score = Math.max(p.best_score, s.score); p.games++; p.correct += s.correct; p.answered += s.answered; p.best_streak = Math.max(p.best_streak, s.best);
   lb.seeds.push(sub.seed);
   fs.writeFileSync(lbPath, JSON.stringify(lb, null, 1) + "\n");
   out(`✅ Partie vérifiée : **${s.score} points** (${s.correct}/${s.answered}, meilleure série ${s.best}). Ton record : ${p.best_score}. Le classement sera mis à jour d'ici une minute.`);
