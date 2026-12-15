@@ -13,3 +13,17 @@ button.tile{cursor:pointer}button.tile:disabled{cursor:default}.tile.good{border
 #feedback{margin:12px 0;font-weight:700;min-height:1.4em}.row{display:flex;gap:8px}.pos{color:var(--ok)}.neg{color:var(--ko)}#stats div{margin-bottom:6px}
 table{width:100%;border-collapse:collapse}th,td{padding:6px;text-align:left;border-bottom:1px solid #333}tr.me{background:#2a2410}
 #user{display:flex;gap:8px;align-items:center;font-size:13px}select{background:#111;color:#eee;border:1px solid var(--b);border-radius:4px;padding:4px}
+
+/* Interface v7 : mini-jeu centré, bordures par rareté, icône du container */
+.stage{min-height:calc(100vh - 70px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:8px 0}
+.stage>section{width:100%;max-width:920px}
+#start,#end,#login{text-align:center}#login input{margin-left:auto;margin-right:auto}
+#game{background:var(--card);border:2px solid var(--rar,#444);border-radius:12px;padding:20px;text-align:center;box-shadow:0 0 24px color-mix(in srgb,var(--rar,#444) 25%,transparent)}
+.layout{align-items:start}.layout aside{text-align:left}.tiles{justify-content:center}.row{justify-content:center}
+.info{display:flex;align-items:center;justify-content:center;gap:12px;margin:8px 0 14px;text-align:left}.info img{width:64px;height:64px;object-fit:contain}
+.badge{color:var(--rar);font-weight:700}
+.tile{width:104px;height:122px;border:3px solid var(--rar,#777)}.tile img{width:56px;height:56px}
+.tile.hidden{border:3px dashed var(--rar,var(--gold))}.tile.hidden b{color:var(--rar,var(--gold))}
+.tile.good{border:3px solid var(--rar);box-shadow:0 0 0 3px var(--ok),0 0 14px var(--ok)}
+.tile.bad{border:3px solid var(--rar);box-shadow:0 0 0 3px var(--ko)}
+button.tile:not(:disabled):hover{filter:brightness(1.25);transform:translateY(-2px)}

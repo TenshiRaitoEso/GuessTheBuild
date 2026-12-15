@@ -7,6 +7,7 @@ const jwtRole = k => { try { return JSON.parse(atob(k.split(".")[1].replace(/-/g
 const SB_SECRET = SB_KEY.startsWith("sb_secret_") || jwtRole(SB_KEY) === "service_role";
 const REMOTE = !!(SB_URL && SB_KEY) && !SB_SECRET;
 const setStatus = m => { const el = $("status"); el.textContent = m || ""; el.hidden = !m; };
+const RAR = {Ordinary: {n: "Ordinary", c: "#9ca3af"}, Unordinary: {n: "Unordinary", c: "#22a447"}, Special: {n: "Special", c: "#3b82f6"}, Rare: {n: "Rare", c: "#a855f7"}, Exclusive: {n: "Exclusive", c: "#ef4444"}, Legendaire: {n: "Légendaire", c: "#ffd700"}};
 let data, g = null, user = null;
 try { user = JSON.parse(localStorage.getItem("guesser_user")); } catch (e) {}
 const hash = async (u, p) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`guesser:${u.toLowerCase()}:${p}`)))].map(b => b.toString(16).padStart(2, "0")).join("");
@@ -67,7 +68,12 @@ function render(picked) {
   const r = g.round, s = g.s, hid = r.build[r.hidden];
   $("progress").textContent = `Manche ${g.n}/${C.ROUNDS}`;
   $("score").textContent = `Score : ${s.score}  •  Série : ${s.streak}`;
-  $("summary").textContent = `Container : ${r.c.Name}  •  Slots : ${r.build.length}  •  Rareté : ${r.rarity}`;
+  $("game").style.setProperty("--rar", RAR[r.rarity].c);
+  const info = $("info"); info.replaceChildren();
+  if (r.c.IconPath) { const im = document.createElement("img"); im.src = encodeURI(r.c.IconPath); im.alt = ""; info.append(im); }
+  const tx = document.createElement("div"), nm = document.createElement("b"), meta = document.createElement("div"), bd = document.createElement("span");
+  nm.textContent = r.c.Name; meta.className = "muted"; meta.textContent = `${r.build.length} slots • Rareté : `; bd.className = "badge"; bd.textContent = RAR[r.rarity].n;
+  meta.append(bd); tx.append(nm, meta); info.append(tx);
   $("build").replaceChildren(...r.build.map((a, i) => i === r.hidden && !r.done ? tile(null, "hidden") : tile(a)));
   $("choices").replaceChildren(...r.choices.map((a, i) => {
     const b = tile(a, r.done ? (a.Id === hid.Id ? "good" : i === picked ? "bad" : "") : "", "button");
