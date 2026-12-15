@@ -56,8 +56,8 @@ function finish() {
   const s = g.s; $("result").textContent = `Score : ${s.score} — ${s.correct}/${C.ROUNDS} bonnes réponses, meilleure série ${s.best}.`;
   const body = "Ne modifie pas ce message, il est vérifié automatiquement.\n\n```json\n" + JSON.stringify({seed: g.seed, a: g.answers.join(",")}) + "\n```";
   const r = repo(), a = $("submit");
+  a.hidden = !r; $("noRepo").hidden = !!r;
   if (r) a.href = `https://github.com/${r}/issues/new?title=${encodeURIComponent("[score] " + s.score)}&body=${encodeURIComponent(body)}`;
-  else a.replaceWith(Object.assign(document.createElement("code"), {textContent: "Renseigne GITHUB_REPO dans config.js pour activer la publication."}));
 }
 $("again").onclick = startGame; $("startBtn").onclick = startGame;
 
@@ -73,6 +73,9 @@ async function loadLeaderboard() {
 }
 
 (async () => {
-  const [a, c] = await Promise.all(["data/artifacts.json", "data/containers.json"].map(f => fetch(f).then(r => r.json())));
-  data = C.prepare(a, c); loadLeaderboard();
+  try {
+    const [a, c] = await Promise.all(["data/artifacts.json", "data/containers.json"].map(f => fetch(f).then(r => { if (!r.ok) throw new Error(f + " : HTTP " + r.status); return r.json(); })));
+    data = C.prepare(a, c); $("startBtn").disabled = false; $("startBtn").textContent = "Jouer";
+  } catch (e) { $("startBtn").textContent = "Indisponible"; $("loadErr").textContent = "Données non chargées (" + e.message + "). Ouvre la page via GitHub Pages ou un serveur web, pas en double-cliquant sur index.html."; }
+  loadLeaderboard();
 })();

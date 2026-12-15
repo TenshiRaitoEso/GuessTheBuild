@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Artifact Guesser</title><link rel="stylesheet" href="style.css"></head>
+<title>Artifact Guesser</title><link rel="stylesheet" href="style.css?v=3"></head>
 <body><header><h1>Artifact Guesser</h1></header>
 <main>
 <section id="start" class="card"><h2>Devine l'artefact manquant</h2>
   <p class="muted">10 manches. Ton score est publié sur le classement via GitHub (compte GitHub requis pour apparaître).</p>
-  <button id="startBtn">Jouer</button></section>
+  <button id="startBtn" disabled>Chargement…</button><p id="loadErr" class="err"></p></section>
 <section id="game" hidden>
   <div class="bar"><span id="progress"></span><span id="score"></span></div>
   <p id="summary" class="muted"></p>
@@ -19,8 +19,8 @@
   </div>
 </section>
 <section id="end" class="card" hidden><h2>Partie terminée</h2><p id="result"></p>
-  <p><a id="submit" target="_blank" rel="noopener"><button>Publier mon score sur le classement</button></a></p>
+  <p><a id="submit" target="_blank" rel="noopener"><button>Publier mon score sur le classement</button></a><code id="noRepo" hidden>Renseigne GITHUB_REPO dans config.js pour activer la publication.</code></p>
   <p class="muted">Une page GitHub s'ouvre avec ton score pré-rempli : clique sur « Submit new issue ». Le score est revérifié automatiquement puis le classement se met à jour en ~1 minute.</p>
   <button id="again" class="ghost">Rejouer</button></section>
 <section class="card"><h2>Classement</h2><table id="lb"><thead><tr><th>#</th><th>Joueur</th><th>Meilleur score</th><th>Parties</th><th>Précision</th><th>Meilleure série</th></tr></thead><tbody></tbody></table></section>
-</main><script src="config.js"></script><script src="core.js"></script><script src="game.js"></script></body></html>
+</main><script src="config.js?v=3"></script><script src="core.js?v=3"></script><script src="game.js?v=3"></script></body></html>
