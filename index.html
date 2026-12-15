@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Artifact Guesser</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Artifact Guesser</h1><div id="user"></div></header>
+<main>
+<section id="login" class="card">
+  <h2>Connexion</h2>
+  <p class="muted">Choisis un pseudo et un mot de passe. Le compte est créé à la première connexion.</p>
+  <input id="u" placeholder="Pseudo (3-20 caractères)" maxlength="20" autocomplete="username">
+  <input id="p" type="password" placeholder="Mot de passe (4 caractères min.)" autocomplete="current-password">
+  <button id="loginBtn">Jouer</button><div id="loginErr" class="err"></div>
+  <div id="modeNote" class="muted"></div>
+</section>
+<section id="game" hidden>
+  <div class="bar"><span id="progress"></span><span id="score"></span></div>
+  <p id="summary" class="muted"></p>
+  <div class="layout">
+    <div><div id="build" class="tiles"></div>
+      <h3>Quel artefact manque ?</h3><div id="choices" class="tiles"></div>
+      <div id="feedback"></div>
+      <div class="row"><button id="giveUp" class="ghost">Abandonner</button><button id="next" hidden>Suivant</button></div></div>
+    <aside class="card"><h3>Stats totales</h3><div id="stats"></div></aside>
+  </div>
+</section>
+<section id="end" class="card" hidden><h2>Partie terminée</h2><div id="result"></div>
+  <button id="again">Rejouer</button></section>
+<section class="card"><h2>Classement</h2><table id="lb"><thead><tr><th>#</th><th>Joueur</th><th>Meilleur score</th><th>Parties</th><th>Précision</th><th>Meilleure série</th></tr></thead><tbody></tbody></table></section>
+</main><script src="config.js"></script><script src="game.js"></script></body></html>
