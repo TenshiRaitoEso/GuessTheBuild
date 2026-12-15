@@ -1,7 +1,12 @@
 "use strict";
 const $ = id => document.getElementById(id), C = GuesserCore;
 const STAT_ORDER = ["Vitality","BulletResistance","MovementSpeed","RunningSpeed","CarryWeight","StaminaRegen","Heal Effectiveness","Radiation","Stamina","HealthRegen","Laceration protection","Explosion protection","Radiation protection","Thermal protection","Bio protection","Psy protection","Bleeding protection","Temperature","Bioinfection","Psy-emission","Resistance electricity","Resistance fire","Resistance chemical","PeriodicHealing","Frost","Bleeding","ReactBurns","ReactCheBurn","ReactElec","ReactLac"];
-const CFG = window.GUESSER_CONFIG || {}, REMOTE = !!(CFG.SUPABASE_URL && CFG.SUPABASE_ANON_KEY);
+const CFG = window.GUESSER_CONFIG || {};
+const SB_URL = (CFG.SUPABASE_URL || "").trim().replace(/\/+$/, "").replace(/\/rest\/v1$/, ""), SB_KEY = (CFG.SUPABASE_ANON_KEY || "").trim();
+const jwtRole = k => { try { return JSON.parse(atob(k.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).role; } catch (e) { return ""; } };
+const SB_SECRET = SB_KEY.startsWith("sb_secret_") || jwtRole(SB_KEY) === "service_role";
+const REMOTE = !!(SB_URL && SB_KEY) && !SB_SECRET;
+const setStatus = m => { const el = $("status"); el.textContent = m || ""; el.hidden = !m; };
 let data, g = null, user = null;
 try { user = JSON.parse(localStorage.getItem("guesser_user")); } catch (e) {}
 const hash = async (u, p) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`guesser:${u.toLowerCase()}:${p}`)))].map(b => b.toString(16).padStart(2, "0")).join("");
@@ -34,8 +39,15 @@ $("loginBtn").onclick = async () => {
   } catch (e) { err.textContent = e.message; }
 };
 async function rpc(name, body) {
-  const r = await fetch(`${CFG.SUPABASE_URL}/rest/v1/rpc/${name}`, {method: "POST", headers: {"Content-Type": "application/json", apikey: CFG.SUPABASE_ANON_KEY, Authorization: "Bearer " + CFG.SUPABASE_ANON_KEY}, body: JSON.stringify(body)});
-  const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.message || "Erreur serveur"); return j;
+  const headers = {"Content-Type": "application/json", apikey: SB_KEY};
+  if (SB_KEY.startsWith("eyJ")) headers.Authorization = "Bearer " + SB_KEY; // les nouvelles clés "publishable" ne sont pas des JWT
+  let r; try { r = await fetch(`${SB_URL}/rest/v1/rpc/${name}`, {method: "POST", headers, body: JSON.stringify(body)}); }
+  catch (e) { throw new Error("Impossible de joindre Supabase : vérifie SUPABASE_URL dans config.js (" + SB_URL + ")."); }
+  const j = await r.json().catch(() => ({}));
+  if (r.ok) return j;
+  if (j.code === "PGRST202" || r.status === 404) throw new Error("Fonction SQL introuvable : exécute supabase_setup.sql dans Supabase (SQL Editor), puis réessaie.");
+  if (r.status === 401 || r.status === 403 || /api key|jwt/i.test(j.message || "")) throw new Error("Clé refusée par Supabase : utilise la clé « anon public » (ou « publishable ») du projet. (" + (j.message || r.status) + ")");
+  throw new Error(j.message || j.hint || "Erreur Supabase (HTTP " + r.status + ")");
 }
 
 function repo() {
@@ -101,7 +113,7 @@ async function loadLeaderboard() {
   const tb = document.querySelector("#lb tbody"), me = user ? user.name.toLowerCase() : "", key = $("sortBy").value;
   let rows = [], failed = false;
   try { const lb = await (await fetch("leaderboard.json?t=" + Date.now())).json(); rows.push(...Object.values(lb.players).map(p => ({...p, total_score: p.total_score ?? p.best_score, verified: true}))); } catch (e) { failed = !REMOTE; }
-  if (REMOTE) try { rows.push(...await rpc("leaderboard", {})); } catch (e) { failed = true; }
+  if (REMOTE) try { rows.push(...await rpc("leaderboard", {})); setStatus(""); } catch (e) { failed = true; setStatus(e.message); }
   rows.sort((a, b) => b[key] - a[key] || b.total_score - a.total_score);
   tb.replaceChildren(...rows.map((p, i) => { const tr = document.createElement("tr"); if (!p.verified && p.username.toLowerCase() === me) tr.className = "me";
     [i + 1, (p.verified ? "✔ " : "") + p.username, p.total_score, p.best_score, p.games, p.answered ? Math.round(100 * p.correct / p.answered) + " %" : "–", p.best_streak].forEach(v => { const td = document.createElement("td"); td.textContent = v; tr.append(td); }); return tr; }));
@@ -114,5 +126,6 @@ $("sortBy").onchange = loadLeaderboard;
     const [a, c] = await Promise.all(["data/artifacts.json", "data/containers.json"].map(f => fetch(f).then(r => { if (!r.ok) throw new Error(f + " : HTTP " + r.status); return r.json(); })));
     data = C.prepare(a, c); $("startBtn").disabled = false; $("startBtn").textContent = "Jouer";
   } catch (e) { $("startBtn").textContent = "Indisponible"; $("loadErr").textContent = "Données non chargées (" + e.message + "). Ouvre la page via GitHub Pages ou un serveur web, pas en double-cliquant sur index.html."; }
+  if (!REMOTE && (SB_URL || SB_KEY)) setStatus(SB_SECRET ? "Cette clé est une clé SECRÈTE (service_role) : ne la publie jamais. Utilise la clé « anon public » / « publishable » dans config.js." : !SB_URL ? "SUPABASE_URL est vide dans config.js (ex : https://xxxx.supabase.co)." : "SUPABASE_ANON_KEY est vide dans config.js.");
   showUser(); loadLeaderboard();
 })();

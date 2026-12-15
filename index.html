@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Artifact Guesser</title><link rel="stylesheet" href="style.css?v=5"></head>
+<title>Artifact Guesser</title><link rel="stylesheet" href="style.css?v=6"></head>
 <body><header><h1>Artifact Guesser</h1><div id="user"></div></header>
 <main>
+<p id="status" class="err" hidden></p>
 <section id="login" class="card" hidden><h2>Connexion</h2>
   <p class="muted">Pseudo + mot de passe : le compte est créé à la première connexion, et tes points s'additionnent sur toutes tes parties.</p>
   <input id="u" maxlength="20" placeholder="Pseudo (3-20 caractères)" autocomplete="username">
@@ -30,4 +31,4 @@
   <p class="muted">Une page GitHub s'ouvre avec ton score pré-rempli : clique sur « Submit new issue ». Le score est revérifié automatiquement puis le classement se met à jour en ~1 minute.</p>
   <button id="again" class="ghost">Rejouer</button></section>
 <section class="card"><h2>Classement</h2><label class="muted">Trier par <select id="sortBy"><option value="total_score">Score total</option><option value="best_score">Meilleure partie</option></select></label><table id="lb"><thead><tr><th>#</th><th>Joueur</th><th>Score total</th><th>Meilleure partie</th><th>Parties</th><th>Précision</th><th>Meilleure série</th></tr></thead><tbody></tbody></table></section>
-</main><script src="config.js?v=5"></script><script src="core.js?v=5"></script><script src="game.js?v=5"></script></body></html>
+</main><script src="config.js?v=6"></script><script src="core.js?v=6"></script><script src="game.js?v=6"></script></body></html>
