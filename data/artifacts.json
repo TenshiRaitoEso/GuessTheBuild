@@ -1,1 +1,1897 @@
-[{"Id":"BlackHole","Name":"Black Hole","IsCounter":false,"IconPath":"Icons/Artos/Black Hole.png","Rarity":"Rare","Bonus":{"Vitality":1.32,"StaminaRegen":12.82,"BulletResistance":25.45,"HealthRegen":3.39},"Malus":{"Psy-emission":2.5,"Bleeding protection":2.6}},{"Id":"Chilly","Name":"Chilly","IsCounter":false,"IconPath":"Icons/Artos/Chilly.png","Rarity":"Rare","Bonus":{"Vitality":6.79,"Temperature":0.72,"Burning":1.13,"Explosion protection":28.09},"Malus":{"Frost":1}},{"Id":"Cycle","Name":"Cycle","IsCounter":true,"IconPath":"Icons/Artos/Loop.png","Rarity":"Rare","Bonus":{"Stamina":38.83,"Bioinfection":7.69,"Bleeding":1.88,"HealthRegen":2.26},"Malus":{}},{"Id":"Static","Name":"Static","IsCounter":false,"IconPath":"Icons/Artos/Static.png","Rarity":"Rare","Bonus":{"BulletResistance":25.45,"Recoil":12.82,"Stamina":30.54},"Malus":{"Radiation":2.5}},{"Id":"Cursed Rose","Name":"Cursed Rose","IsCounter":false,"IconPath":"Icons/Artos/Cursed Rose.png","Rarity":"Rare","Bonus":{"BulletResistance":29.22,"Explosion protection":22.43,"StamRegen":5.47},"Malus":{"Radiation":1.25}},{"Id":"Crust","Name":"Crust","IsCounter":false,"IconPath":"Icons/Artos/Crust.png","Rarity":"Rare","Bonus":{"HealthRegen":3.77,"Bleeding":-2.07,"Bleeding protection":4.9,"BulletResistance":4.9},"Malus":{"Bioinfection":1.25}},{"Id":"Pumpkin","Name":"Pumpkin","IsCounter":true,"IconPath":"Icons/Artos/Pumpkin.png","Rarity":"Rare","Bonus":{"CarryWeight":18.47,"StaminaRegen":8.67,"Radiation":7.69,"Vitality":1.89},"Malus":{}},{"Id":"Scrubber","Name":"Scrubber","IsCounter":true,"IconPath":"Icons/Artos/Scrubber.png","Rarity":"Rare","Bonus":{"Heal Effectiveness":11.69,"StaminaRegen":7.92,"Bioinfection":5.73,"Radiation":2.41,"ReactLac":1.7},"Malus":{}},{"Id":"Acid Crystal","Name":"Acid Crystal","IsCounter":false,"IconPath":"Icons/Artos/Acid Crystal.png","Rarity":"Rare","Bonus":{"HealthRegen":2.26,"Bio protection":56.55,"Bioinfection":4.07,"ReactCheBurn":1.7,"Resistance chemical":13.76},"Malus":{"Vitality":8.0}},{"Id":"Coil","Name":"Coil","IsCounter":false,"IconPath":"Icons/Artos/Coil.png","Rarity":"Rare","Bonus":{"MovementSpeed":3.02,"RunningSpeed":3.02,"CarryWeight":8.86,"Bleeding protection":8.11},"Malus":{"Temperature":2.5}},{"Id":"Cone","Name":"Cone","IsCounter":true,"IconPath":"Icons/Artos/Cone.png","Rarity":"Rare","Bonus":{"Stamina":38.45,"RunningSpeed":1.13,"Temperature":7.69,"Burning":0.57,"Heal Effectiveness":19.23},"Malus":{}},{"Id":"Magma","Name":"Magma","IsCounter":false,"IconPath":"Icons/Artos/Magma.png","Rarity":"Rare","Bonus":{"Vitality":5.28,"BulletResistance":8.29,"Stability":12.44,"Stamina":30.54},"Malus":{"Temperature":2.5}},{"Id":"Fossil","Name":"Fossil","IsCounter":false,"IconPath":"Icons/Artos/Fossil.png","Rarity":"Rare","Bonus":{"Vitality":5.28,"PeriodicHealing":1.13,"StaminaRegen":6.79},"Malus":{"Bioinfection":2.5}},{"Id":"Colophony","Name":"Colophony","IsCounter":false,"IconPath":"Icons/Artos/Colophony.png","Rarity":"Rare","Bonus":{"Vitality":2.26,"CarryWeight":21.87,"HealthRegen":5.09,"StaminaRegen":2.45},"Malus":{"Bioinfection":1.25}},{"Id":"WolfTears","Name":"Wolf Tears","IsCounter":true,"IconPath":"Icons/Artos/Wolf Tears.png","Rarity":"Rare","Bonus":{"ReactBurns":0.94,"CarryWeight":11.12,"BulletResistance":7.73,"Temperature":4.07,"Stamina":23.37},"Malus":{"Radiation":0.5}},{"Id":"Prima","Name":"Prima","IsCounter":false,"IconPath":"Icons/Artos/Prima.png","Rarity":"Rare","Bonus":{"Laceration protection":23.0,"CarryWeight":23.37,"Bleeding":1.51},"Malus":{"Radiation":1.25}},{"Id":"Gills","Name":"Gills","IsCounter":false,"IconPath":"Icons/Artos/Gills.png","Rarity":"Rare","Bonus":{"Vitality":3.39,"HealthRegen":5.84,"Bleeding protection":6.97,"StaminaRegen":6.03},"Malus":{"Radiation":2.5}},{"Id":"Beryy","Name":"Berry","IsCounter":false,"IconPath":"Icons/Artos/Berry.png","Rarity":"Rare","Bonus":{"Vitality":3.39,"HealthRegen":2.07,"Bleeding":1.51},"Malus":{"Radiation":1.25}},{"Id":"Cryogen","Name":"Cryogen","IsCounter":true,"IconPath":"Icons/Artos/Cryogen.png","Rarity":"Rare","Bonus":{"BulletResistance":10.18,"CarryWeight":19.42,"Temperature":5.73,"StaminaRegen":5.28},"Malus":{}},{"Id":"Dark Crystal","Name":"Dark Crystal","IsCounter":false,"IconPath":"Icons/Artos/Dark Crystal.png","Rarity":"Rare","Bonus":{"HealthRegen":4.52,"StaminaRegen":4.34,"Radiation":2.41,"Vitality":3.77},"Malus":{"Psy-emission":0.63}},{"Id":"Stress Fest","Name":"Stress Fest","IsCounter":false,"IconPath":"Icons/Artos/Stress fest.png","Rarity":"Rare","Bonus":{"MovementSpeed":1.79,"RunningSpeed":1.79,"Heal Effectiveness":21.87,"CarryWeight":16.4},"Malus":{"Temperature":1.25,"BulletResistance":2.46}},{"Id":"Steel Hedgehog","Name":"Steel Hedgehog","IsCounter":false,"IconPath":"Icons/Artos/Steel Hedgehog.png","Rarity":"Rare","Bonus":{"BulletResistance":32.8,"Stamina":36.76,"Heal Effectiveness":5.65,"Laceration protection":25.82,"ReactLac":2.45},"Malus":{"Psy-emission":2.5}},{"Id":"Polyhedron","Name":"Polyhedron","IsCounter":false,"IconPath":"Icons/Artos/Polyhedron.png","Rarity":"Rare","Bonus":{"StaminaRegen":8.11,"Stamina":52.4,"RunningSpeed":1.41,"MovementSpeed":1.41},"Malus":{"Radiation":2.5}},{"Id":"Mug","Name":"Mug","IsCounter":false,"IconPath":"Icons/Artos/Mug.png","Rarity":"Rare","Bonus":{"Vitality":3.02,"Explosion protection":32.05,"Bioinfection":2.41,"HealthRegen":2.64,"CarryWeight":7.16},"Malus":{"Radiation":0.63}},{"Id":"Leech","Name":"Leech","IsCounter":true,"IconPath":"Icons/Artos/Leech.png","Rarity":"Rare","Bonus":{"CarryWeight":13.2,"Radiation protection":56.55,"Radiation":4.07,"ReactLac":3.02},"Malus":{"Vitality":8.0}},{"Id":"Heel","Name":"Heel","IsCounter":false,"IconPath":"Icons/Artos/Heel.png","Rarity":"Rare","Bonus":{"Heal Effectiveness":32.8,"Explosion protection":33.74,"BulletResistance":9.8,"Temperature":0.72,"ReactBurns":2.83,"Laceration protection":34.31},"Malus":{"Frost":1}},{"Id":"Phlegm","Name":"Phlegm","IsCounter":false,"IconPath":"Icons/Artos/Phelgm.png","Rarity":"Rare","Bonus":{"MovementSpeed":0.47,"RunningSpeed":0.47,"Heal Effectiveness":16.4,"Bleeding protection":6.6,"Bleeding":1.51},"Malus":{"Bioinfection":1.25}},{"Id":"Loop","Name":"Loop","IsCounter":false,"IconPath":"Icons/Artos/Noose.png","Rarity":"Rare","Bonus":{"MovementSpeed":3.02,"RunningSpeed":3.02,"Recoil":8.86,"Bleeding":1.89},"Malus":{"Radiation":2.5}},{"Id":"Jelly","Name":"Jelly","IsCounter":false,"IconPath":"Icons/Artos/Jelly.png","Rarity":"Rare","Bonus":{"CarryWeight":21.87,"BulletResistance":29.22,"Laceration protection":23.0},"Malus":{"Bioinfection":1.25}},{"Id":"Bismuth","Name":"Bismuth","IsCounter":false,"IconPath":"Icons/Artos/Bismuth.png","Rarity":"Rare","Bonus":{"HealthRegen":5.28,"Recoil":11.5,"Sway":36.0},"Malus":{"Bioinfection":2.5}},{"Id":"Burr","Name":"Burr","IsCounter":true,"IconPath":"Icons/Artos/Burr.png","Rarity":"Rare","Bonus":{"Stamina":23.37,"MovementSpeed":0.94,"RunningSpeed":0.94,"Radiation":4.07,"StaminaRegen":2.83},"Malus":{"Psy-emission":0.5}},{"Id":"Lollipop","Name":"Lollipop","IsCounter":true,"IconPath":"Icons/Artos/Lollipop.png","Rarity":"Rare","Bonus":{"Stamina":23.37,"Laceration protection":15.46,"Radiation":4.07,"Vitality":1.13,"StaminaRegen":5.28,"ReactLac":1.13},"Malus":{"Bioinfection":0.5}},{"Id":"Ice Hedgehog","Name":"Ice Hedgehog","IsCounter":false,"IconPath":"Icons/Artos/Ice Hedgehog.png","Rarity":"Rare","Bonus":{"Stamina":24.5,"MovementSpeed":2.54,"RunningSpeed":2.54,"StaminaRegen":7.35,"ReactLac":1.13},"Malus":{"Bioinfection":1.25}},{"Id":"Peg-Top","Name":"Peg-Top","IsCounter":true,"IconPath":"Icons/Artos/Peg-top.png","Rarity":"Rare","Bonus":{"Laceration protection":36.57,"Explosion protection":18.85,"Psy-emission":7.69,"BulletResistance":12.82},"Malus":{}},{"Id":"Lemna","Name":"Lemna","IsCounter":true,"IconPath":"Icons/Artos/Lemna.png","Rarity":"Rare","Bonus":{"CarryWeight":13.2,"Bio protection":122.53,"Bioinfection":5.73,"ReactCheBurn":2.26,"Resistance chemical":18.28,"HealthRegen":0.94},"Malus":{"Vitality":16.0}},{"Id":"Gum","Name":"Gum","IsCounter":true,"IconPath":"Icons/Artos/Gum.png","Rarity":"Rare","Bonus":{"Radiation":5.73,"Temperature":2.41,"Bleeding":2.83,"BulletResistance":4.9,"ReactCheBurn":2.07,"HealthRegen":2.83},"Malus":{}},{"Id":"Shard","Name":"Shard","IsCounter":false,"IconPath":"Icons/Artos/Shard.png","Rarity":"Rare","Bonus":{"Vitality":4.9,"Heal Effectiveness":17.34,"HealthRegen":1.32,"StaminaRegen":6.03},"Malus":{"Bioinfection":2.5}},{"Id":"Spiral","Name":"Spiral","IsCounter":false,"IconPath":"Icons/Artos/Spiral.png","Rarity":"Rare","Bonus":{"MovementSpeed":2.54,"RunningSpeed":2.54,"Heal Effectiveness":13.57,"CarryWeight":21.87},"Malus":{"Radiation":1.25,"Vitality":0.5}},{"Id":"Inkwell","Name":"Inkwell","IsCounter":false,"IconPath":"Icons/Artos/Inkwell.png","Rarity":"Rare","Bonus":{"HealthRegen":5.09,"Laceration protection":23.0,"ReactLac":2.26,"Vitality":3.02},"Malus":{"Bioinfection":1.25}},{"Id":"Helium","Name":"Helium","IsCounter":false,"IconPath":"Icons/Artos/Helium.png","Rarity":"Rare","Bonus":{"MovementSpeed":2.83,"RunningSpeed":2.83,"HealthRegen":4.15,"Stability":3.58,"StaminaRegen":6.03},"Malus":{"Bioinfection":2.5}},{"Id":"Firebird","Name":"Firebird","IsCounter":false,"IconPath":"Icons/Artos/Firebird.png","Rarity":"Rare","Bonus":{"HealthRegen":3.58,"Heal Effectiveness":21.87,"Bleeding":1.89,"Bleeding protection":2.83},"Malus":{"Temperature":1.25}},{"Id":"Hedgehog","Name":"Hedgehog","IsCounter":true,"IconPath":"Icons/Artos/Hedgehog.png","Rarity":"Rare","Bonus":{"CarryWeight":13.2,"Radiation protection":122.53,"Radiation":5.73,"ReactLac":1.89,"Stamina":6.6,"Laceration protection":18.28},"Malus":{"Temperature":1.25}},{"Id":"Frame","Name":"Frame","IsCounter":true,"IconPath":"Icons/Artos/Frame.png","Rarity":"Rare","Bonus":{"CarryWeight":23.37,"StaminaRegen":5.66,"Radiation":2.41,"Temperature":2.41,"Bioinfection":2.41,"Psy-emission":2.41},"Malus":{}},{"Id":"Atom","Name":"Atom","IsCounter":true,"IconPath":"Icons/Artos/Atom.png","Rarity":"Rare","Bonus":{"Vitality":2.64,"StaminaRegen":8.67,"Radiation":2.41,"Temperature":2.41,"Bioinfection":2.41,"Psy-emission":2.41,"Bleeding":1.32},"Malus":{}},{"Id":"Sponge","Name":"Sponge","IsCounter":false,"IconPath":"Icons/Artos/Sponge.png","Rarity":"Rare","Bonus":{"Laceration protection":23.0,"Explosion protection":24.13,"ReactLac":1.7,"HealthRegen":2.07,"CarryWeight":5.28},"Malus":{"Radiation":1.25}},{"Id":"Shrimp","Name":"Shrimp","IsCounter":false,"IconPath":"Icons/Artos/Shrimp.png","Rarity":"Rare","Bonus":{"Carryweight":27.52,"BulletResistance":17.91,"Explosion protection":14.7},"Malus":{"Psy-emission":1.25,"Vitality":0.5}},{"Id":"White Rose","Name":"White Rose","IsCounter":true,"IconPath":"Icons/Artos/White Rose.png","Rarity":"Rare","Bonus":{"Carryweight":18.47,"Stamina":19.23,"ReactElec":1.7,"Psy-emission":5.73},"Malus":{}},{"Id":"Larva","Name":"Larva","IsCounter":false,"IconPath":"Icons/Artos/Larva.png","Rarity":"Rare","Bonus":{"Vitality":2.26,"Stamina":32.8,"Radiation":-0.57,"Heal Effectiveness":21.87,"Temperature":2.41},"Malus":{"Bioinfection":0.63}},{"Id":"Veiner","Name":"Veiner","IsCounter":true,"IconPath":"Icons/Artos/Veiner.png","Rarity":"Rare","Bonus":{"CarryWeight":21.87,"BulletResistance":14.33,"StaminaRegen":3.77,"Psy-emission":2.41},"Malus":{"Radiation":0.63}},{"Id":"Timber","Name":"Timber","IsCounter":true,"IconPath":"Icons/Artos/Timber.png","Rarity":"Rare","Bonus":{"HealthRegen":2.64,"BulletResistance":20.36,"StaminaRegen":10.37,"Radiation":2.41},"Malus":{"Temperature":0.63}},{"Id":"Dumbbell","Name":"Dumbbell","IsCounter":false,"IconPath":"Icons/Artos/Dumbell.png","Rarity":"Rare","Bonus":{"Vitality":1.13,"Heal Effectiveness":24.69,"Laceration protection":34.5,"RunningSpeed":1.41,"MovementSpeed":1.41,"CarryWeight":18.47},"Malus":{"Radiation":2.5}},{"Id":"Onion","Name":"Onion","IsCounter":true,"IconPath":"Icons/Artos/Onion.png","Rarity":"Rare","Bonus":{"Stamina":27.9,"BulletResistance":12.44,"Psy-emission":2.41,"Bleeding protection":3.96},"Malus":{"Radiation":0.63}},{"Id":"Snail","Name":"Snail","IsCounter":true,"IconPath":"Icons/Artos/Snail.png","Rarity":"Rare","Bonus":{"Stamina":31.29,"HealthRegen":2.64,"Bioinfection":5.73,"Bleeding":0.57,"Bleeding protection":4.34},"Malus":{}},{"Id":"Prism","Name":"Prism","IsCounter":false,"IconPath":"Icons/Artos/Prism.png","Rarity":"Rare","Bonus":{"BulletResistance":36.57,"Explosion protection":28.27,"Stability":4.9,"StaminaRegen":6.79},"Malus":{"Psy-emission":2.5}},{"Id":"Rose","Name":"Rose","IsCounter":false,"IconPath":"Icons/Artos/Rose.png","Rarity":"Rare","Bonus":{"BulletResistance":21.87,"Explosion protection":16.96,"CarryWeight":12.25},"Malus":{"Psy-emission":1.25}},{"Id":"Radiator","Name":"Radiator","IsCounter":true,"IconPath":"Icons/Artos/Radiator.png","Rarity":"Rare","Bonus":{"MovementSpeed":1.32,"RunningSpeed":1.32,"Temperature":5.73,"Psy-emission":2.41,"Burning":0.75,"ReactBurns":1.51},"Malus":{}},{"Id":"Bracelet","Name":"Bracelet","IsCounter":false,"IconPath":"Icons/Artos/Bracelet.png","Rarity":"Rare","Bonus":{"MovementSpeed":3.02,"RunningSpeed":3.02,"StaminaRegen":9.05,"Stamina":30.54,"vitality":0.94},"Malus":{"Psy-emission":2.5}},{"Id":"Swamp Rot","Name":"Swamp Rot","IsCounter":true,"IconPath":"Icons/Artos/Swamp Rot.png","Rarity":"Rare","Bonus":{"StaminaRegen":6.03,"Heal Effectiveness":9.05,"Bioinfection":5.73,"ReactCheBurn":1.7,"Vitality":0.57},"Malus":{}},{"Id":"Scallop","Name":"Scallop","IsCounter":false,"IconPath":"Icons/Artos/Scallop.png","Rarity":"Rare","Bonus":{"BulletResistance":25.45,"Explosion protection":19.6,"Bleeding":1.7},"Malus":{"Radiation":1.25}},{"Id":"Frost","Name":"Frost","IsCounter":false,"IconPath":"Icons/Artos/Frost.png","Rarity":"Rare","Bonus":{"Heal Effectiveness":11.69,"Laceration protection":32.8,"Temperature":0.36,"ReactLac":1.7,"Stamina":18.28,"BulletResistance":4.9},"Malus":{"Frost":0.5}},{"Id":"EyeStorm","Name":"Eye of the Storm","IsCounter":true,"IconPath":"Icons/Artos/Eye of the Storm.png","Rarity":"Rare","Bonus":{"MovementSpeed":1.88,"RunningSpeed":1.88,"CarryWeight":18.47,"Thermal protection":103.68,"Bio protection":103.68,"Temperature":4.07,"Bioinfection":4.07},"Malus":{"Vitality":14.8}},{"Id":"Sticky","Name":"Sticky Burr","IsCounter":true,"IconPath":"Icons/Artos/Sticky Burr.png","Rarity":"Rare","Bonus":{"Stamina":27.14,"MovementSpeed":1.04,"RunningSpeed":1.04,"Radiation":5.73},"Malus":{}},{"Id":"Kettlebell","Name":"Kettlebell","IsCounter":true,"IconPath":"Icons/Artos/Kettlebell.png","Rarity":"Rare","Bonus":{"CarryWeight":13.2,"Thermal protection":122.53,"Temperature":5.73,"ReactBurns":1.51,"Resistance fire":18.28,"MovementSpeed":0.38},"Malus":{"Vitality":16.0}},{"Id":"Wicked Hedgehog","Name":"Wicked Hedgehog","IsCounter":true,"IconPath":"Icons/Artos/Wicked Hedgehog.png","Rarity":"Rare","Bonus":{"Stamina":35.06,"Radiation":2.41,"Temperature":2.41,"ReactLac":1.69,"Bioinfection":2.41,"MovementSpeed":1.32,"RunningSpeed":1.32,"Psy-emission":2.41},"Malus":{}},{"Id":"Lard","Name":"Lard","IsCounter":false,"IconPath":"Icons/Artos/Lard.png","Rarity":"Rare","Bonus":{"HealthRegen":3.77,"Vitality":0.75,"Heal Effectiveness":11.69,"Stamina":18.28},"Malus":{"Radiation":1.25}},{"Id":"Embryo","Name":"Embryo","IsCounter":true,"IconPath":"Icons/Artos/Embryo.png","Rarity":"Rare","Bonus":{"RunningSpeed":0.66,"StaminaRegen":3.77,"Bioinfection":4.07,"Bleeding":1.88,"ReactCheBurn":1.32,"MovementSpeed":0.66},"Malus":{"Radiation":0.5}},{"Id":"Rime","Name":"Rime","IsCounter":false,"IconPath":"Icons/Artos/Rime.png","Rarity":"Rare","Bonus":{"BulletResistance":25.45,"Laceration protection":26.96,"Temperature":0.36,"Explosion protection":14.7},"Malus":{"Frost":0.5}},{"Id":"Whirlwind","Name":"Whirlwind","IsCounter":false,"IconPath":"Icons/Artos/Whirlwind.png","Rarity":"Rare","Bonus":{"MovementSpeed":2.83,"RunningSpeed":2.83,"Resistance electricity":34.5,"Temperature":0.36,"ReactBurns":2.07,"Burning":0.57},"Malus":{"Frost":0.5}},{"Id":"Hoop","Name":"Hoop","IsCounter":false,"IconPath":"Icons/Artos/Hoop.png","Rarity":"Rare","Bonus":{"HealthRegen":5.84,"BulletResistance":23.0,"Stamina":27.52},"Malus":{"Psy-emission":2.5}},{"Id":"Sun","Name":"Sun","IsCounter":false,"IconPath":"Icons/Artos/Sun.png","Rarity":"Rare","Bonus":{"Vitality":4.9,"HealthRegen":4.15,"ReactBurns":2.07,"Bleeding protection":7.35},"Malus":{"Temperature":2.5}},{"Id":"Viburnum","Name":"Viburnum Branch","IsCounter":false,"IconPath":"Icons/Artos/Viburnum Branch.png","Rarity":"Rare","Bonus":{"Vitality":3.77,"Heal Effectiveness":27.52,"Stamina":30.54,"Bleeding":0.75},"Malus":{"Radiation":2.5}},{"Id":"Fahrenheit","Name":"Fahrenheit","IsCounter":true,"IconPath":"Icons/Artos/Fahrenheit.png","Rarity":"Rare","Bonus":{"BulletResistance":23.37,"Temperature":2.41,"Stamina":26.2,"ReactLac":1.89,"HealthRegen":2.26},"Malus":{"Frost":0.5}},{"Id":"Proto-Onion","Name":"Proto-Onion","IsCounter":true,"IconPath":"Icons/Artos/Proto-Onion.png","Rarity":"Rare","Bonus":{"StaminaRegen":6.79,"Heal Effectiveness":10.37,"Radiation":5.73,"HealthRegen":1.89},"Malus":{}},{"Id":"Candlelight","Name":"Candlelight","IsCounter":true,"IconPath":"Icons/Artos/Candlelight.png","Rarity":"Rare","Bonus":{"HealthRegen":2.26,"StaminaRegen":6.03,"Temperature":5.73,"BulletResistance":3.96},"Malus":{}},{"Id":"Heart","Name":"Heart","IsCounter":false,"IconPath":"Icons/Artos/Heart.png","Rarity":"Rare","Bonus":{"HealthRegen":5.09,"StaminaRegen":6.22,"Heal Effectiveness":11.88,"PeriodicHealing":0.38},"Malus":{"Radiation":1.25}},{"Id":"Rattle","Name":"Rattle","IsCounter":false,"IconPath":"Icons/Artos/Rattle.png","Rarity":"Rare","Bonus":{"Stamina":35.06,"MovementSpeed":1.32,"RunningSpeed":1.32,"StaminaRegen":4.15},"Malus":{"Temperature":1.25}},{"Id":"Amberite","Name":"Amberite","IsCounter":true,"IconPath":"Icons/Artos/Amberite.png","Rarity":"Rare","Bonus":{"CarryWeight":28.27,"MovementSpeed":1.13,"RunningSpeed":1.13,"StaminaRegen":6.6,"Temperature":2.41},"Malus":{"Radiation":0.63}},{"Id":"Golden","Name":"Golden Prima","IsCounter":false,"IconPath":"Icons/Artos/Golden Prima.png","Rarity":"Rare","Bonus":{"CarryWeight":31.29,"MovementSpeed":1.79,"RunningSpeed":1.79,"StaminaRegen":6.6,"Stamina":24.5},"Malus":{"Radiation":1.25}},{"Id":"Red","Name":"Red Crystal","IsCounter":true,"IconPath":"Icons/Artos/Red Crystal.png","Rarity":"Rare","Bonus":{"Resistance fire":13.76,"ReactBurns":1.7,"Temperature":4.07,"Thermal protection":56.55,"Stamina":24.5},"Malus":{"Vitality":8.0}},{"Id":"Tallow","Name":"Tallow","IsCounter":true,"IconPath":"Icons/Artos/Tallow.png","Rarity":"Rare","Bonus":{"MovementSpeed":0.57,"RunningSpeed":0.57,"Temperature":2.41,"Healing Effectiveness":21.87,"HealthRegen":3.58,"Explosion Protection":56.55,"Stamina":24.5},"Malus":{"Radiation":1.25}},{"Id":"Spectral","Name":"Spectral Crystal","IsCounter":true,"IconPath":"Icons/Artos/Spectral Crystal.png","Rarity":"Rare","Bonus":{"Resistance electricity":13.76,"ReactElec":1.7,"Psy-emission":4.07,"Psy protection":56.55,"StaminaRegen":4.34},"Malus":{"Vitality":8.0}},{"Id":"Disintegrator","Name":"Disintegrator","IsCounter":true,"IconPath":"Icons/Artos/Disintegrator.png","Rarity":"Rare","Bonus":{"Stamina":31.29,"StaminaRegen":4.9,"ReactElec":1.89,"RunningSpeed":0.85,"MovementSpeed":0.85,"Psy-emission":5.73},"Malus":{}},{"Id":"Transformer","Name":"Transformer","IsCounter":true,"IconPath":"Icons/Artos/Transformer.png","Rarity":"Rare","Bonus":{"Stamina":35.06,"CarryWeight":16.4,"Bioinfection":2.41,"Psy-emission":5.73,"ReactElec":2.07},"Malus":{}},{"Id":"Bismuth","Name":"Bismuth","IsCounter":true,"IconPath":"Icons/Artos/Bismuth.png","Rarity":"Rare","Bonus":{"HealthRegen":5.84,"Recoil":11.12,"Sway":11.5},"Malus":{"Bioinfection":2.5}},{"Id":"Comet","Name":"Comet","IsCounter":false,"IconPath":"Icons/Artos/Comet.png","Rarity":"Rare","Bonus":{"Stamina":40.72,"MovementSpeed":1.51,"RunningSpeed":1.51,"StaminaRegen":4.71,"CarryWeight":6.22},"Malus":{"Temperature":1.25}},{"Id":"Opal","Name":"Opal","IsCounter":false,"IconPath":"Icons/Artos/Opal.png","Rarity":"Rare","Bonus":{"Stamina":54.29,"BulletResistance":48.63,"Temperature":0.72,"Stability":12.25},"Malus":{"Vitality":2.9,"Frost":1.0}},{"Id":"Snake","Name":"Snake Eye","IsCounter":false,"IconPath":"Icons/Artos/Snake Eye.png","Rarity":"Rare","Bonus":{"Vitality":4.9,"MovementSpeed":1.88,"RunningSpeed":1.89,"Stamina":27.52},"Malus":{"Psy-emission":2.5,"Heal Effectiveness":4.5}},{"Id":"Leaded","Name":"Leaded Glass","IsCounter":true,"IconPath":"Icons/Artos/Leaded Glass.png","Rarity":"Rare","Bonus":{"HealthRegen":2.66,"Radiation":2.41,"Temperature":0.36,"Psy-emission":2.41,"Burning":0.57,"ReactBurns":0.94,"Vitality":1.13},"Malus":{"Frost":0.5}},{"Id":"Retina","Name":"Retina","IsCounter":false,"IconPath":"Icons/Artos/Retina.png","Rarity":"Rare","Bonus":{"MovementSpeed":2.54,"RunningSpeed":2.54,"StaminaRegen":7.35,"Bioinfection":2.41,"Bleeding":1.89},"Malus":{"Psy-emission":1.25,"ReactBurns":4.9}},{"Id":"Raisin","Name":"Raisin","IsCounter":false,"IconPath":"Icons/Artos/Raisin.png","Rarity":"Rare","Bonus":{"MovementSpeed":4.05,"RunningSpeed":4.05,"StaminaRegen":9.05,"Stamina":54.29,"Stability":4.9},"Malus":{"Vitality":2.7,"Temperature":2.5}},{"Id":"DarkVib","Name":"Dark Viburnum","IsCounter":false,"IconPath":"Icons/Artos/Dark Viburnum.png","Rarity":"Rare","Bonus":{"MovementSpeed":2.17,"RunningSpeed":2.17,"StaminaRegen":12.06,"HealthRegen":8.29},"Malus":{"Recoil":7.6,"Psy-emission":2.5}},{"Id":"Crystal","Name":"Crystal of Inside Out","IsCounter":false,"IconPath":"Icons/Artos/Crystal of Inside Out.png","Rarity":"Rare","Bonus":{"Stamina":32.8,"CarryWeight":31.29,"Radiation":2.41,"StaminaRegen":5.47},"Malus":{"Bioinfection":1.25}},{"Id":"Bubblegum","Name":"Bubblegum","IsCounter":false,"IconPath":"Icons/Artos/Bubblegum.png","Rarity":"Rare","Bonus":{"BulletResistance":48.63,"Explosion protection":37.51,"Laceration protection":38.08,"ReactLac":3.58},"Malus":{"MovementSpeed":1.5,"RunningSpeed":1.5,"Temperature":2.5}},{"Id":"Chicken","Name":"Chicken God","IsCounter":false,"IconPath":"Icons/Artos/Chicken God.png","Rarity":"Rare","Bonus":{"Vitality":4.34,"CarryWeight":21.87,"Temperature":0.36,"ReactElec":1.89,"ReactLac":1.89,"ReactBurns":1.89,"ReactCheBurn":1.89,"StaminaRegen":5.47},"Malus":{"Frost":0.5}},{"Id":"Ilyich","Name":"Ilyich Lamp","IsCounter":true,"IconPath":"Icons/Artos/Ilyich Lamp.png","Rarity":"Rare","Bonus":{"CarryWeight":17.72,"Psy protection":122.53,"Psy-emission":5.73,"ReactElec":2.26,"Resistance electricity":18.28},"Malus":{"Vitality":16.0}},{"Id":"Tiny key","Name":"Tiny key","IsCounter":false,"IconPath":"Icons/Artos/Tiny Key.png","Rarity":"Rare","Bonus":{"Recoil":15.08,"Sway":21.11,"BulletResistance":23.0},"Malus":{"Radiation":2.5}},{"Id":"Mirror","Name":"Mirror","IsCounter":true,"IconPath":"Icons/Artos/Mirror.png","Rarity":"Rare","Bonus":{"MovementSpeed":1.89,"RunningSpeed":1.89,"CarryWeight":18.47,"Radiation proctection":122.53,"Psy proctection":122.53,"Radiation":4.07,"Psy-emission":4.07},"Malus":{"Vitality":14.8}},{"Id":"Battery","Name":"Battery","IsCounter":false,"IconPath":"Icons/Artos/Battery.png","Rarity":"Rare","Bonus":{"Stamina":28.65,"MovementSpeed":2.17,"RunningSpeed":2.17,"ReactElec":2.45,"Resistance electricity":20.17},"Malus":{"Radiation":1.25}},{"Id":"Inside","Name":"Inside","IsCounter":false,"IconPath":"Icons/Artos/Inside Out Rose.png","Rarity":"Rare","Bonus":{"BulletResistance":30.73,"Stability":21.11,"StaminaRegen":8.11},"Malus":{"Heal Effectiveness":17.0,"Bioinfection":2.5}},{"Id":"Egg","Name":"Egg","IsCounter":false,"IconPath":"Icons/Artos/Egg.png","Rarity":"Rare","Bonus":{"Stamina":48.82,"CarryWeight":46.75,"Bleeding protection":9.61},"Malus":{"Radiation":2.5}},{"Id":"Link","Name":"Link","IsCounter":false,"IconPath":"Icons/Artos/Link.png","Rarity":"Rare","Bonus":{"Vitality":5.28,"MovementSpeed":0.75,"RunningSpeed":0.75,"CarryWeight":27.52,"HealthRegen":3.39},"Malus":{"Temperature":2.5}},{"Id":"Flicker","Name":"Flicker","IsCounter":false,"IconPath":"Icons/Artos/Flicker.png","Rarity":"Rare","Bonus":{"MovementSpeed":2.54,"RunningSpeed":2.54,"HealthRegen":4.52,"ReactElec":2.64,"Resistance electricity":23.0},"Malus":{"Psy-emission":1.25}}]
+[
+  {
+    "Id": "BlackHole",
+    "Name": "Black Hole",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Black Hole.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 1.32,
+      "StaminaRegen": 12.82,
+      "BulletResistance": 25.45,
+      "HealthRegen": 3.39
+    },
+
+    "Malus": {
+      "Psy-emission": 2.50,
+      "Bleeding protection": 2.60
+    }
+  },
+  {
+    "Id": "Chilly",
+    "Name": "Chilly",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Chilly.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 6.79,
+      "Temperature": 0.72,
+      "MovementSpeed": 0.66,
+      "RunningSpeed": 0.66,
+      "Burning": 1.13,
+      "Explosion protection": 28.09
+    },
+
+    "Malus": {
+      "Frost": 1
+    }
+  },
+  {
+    "Id": "Cycle",
+    "Name": "Cycle",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Loop.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 38.83,
+      "Bioinfection": 7.69,
+      "Bleeding": 1.88,
+      "HealthRegen": 2.26
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Static",
+    "Name": "Static",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Static.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "BulletResistance": 25.45,
+      "Recoil": 12.82,
+      "Stamina": 30.54
+    },
+
+    "Malus": {
+      "Radiation": 2.50
+    }
+  },
+  {
+    "Id": "Cursed Rose",
+    "Name": "Cursed Rose",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Cursed Rose.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "BulletResistance": 29.22,
+      "Explosion protection": 22.43,
+      "StamRegen": 5.47
+    },
+
+    "Malus": {
+      "Radiation": 1.25
+    }
+  },
+  {
+    "Id": "Crust",
+    "Name": "Crust",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Crust.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 3.77,
+      "Bleeding": -2.07,
+      "Bleeding protection": 4.90,
+      "BulletResistance": 4.90
+    },
+
+    "Malus": {
+      "Bioinfection": 1.25
+    }
+  },
+  {
+    "Id": "Pumpkin",
+    "Name": "Pumpkin",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Pumpkin.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "CarryWeight": 18.47,
+      "StaminaRegen": 8.67,
+      "Radiation": 7.69,
+      "Vitality": 1.89
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Scrubber",
+    "Name": "Scrubber",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Scrubber.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Heal Effectiveness": 11.69,
+      "StaminaRegen": 7.92,
+      "Bioinfection": 5.73,
+      "Radiation": 2.41,
+      "ReactLac": 1.70
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Acid Crystal",
+    "Name": "Acid Crystal",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Acid Crystal.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 2.26,
+      "Bio protection": 56.55,
+      "Bioinfection": 4.07,
+      "ReactCheBurn": 1.70,
+      "Resistance chemical": 13.76
+    },
+
+    "Malus": {
+      "Vitality": 8.00
+    }
+  },
+  {
+    "Id": "Coil",
+    "Name": "Coil",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Coil.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 3.02,
+      "RunningSpeed": 3.02,
+      "CarryWeight": 8.86,
+      "Bleeding protection": 8.11
+    },
+
+    "Malus": {
+      "Temperature": 2.50
+    }
+  },
+  {
+    "Id": "Cone",
+    "Name": "Cone",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Cone.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 38.45,
+      "RunningSpeed": 1.13,
+      "Temperature": 7.69,
+      "Burning": 0.57,
+      "Heal Effectiveness": 19.23
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Magma",
+    "Name": "Magma",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Magma.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 5.28,
+      "BulletResistance": 8.29,
+      "Stability": 12.44,
+      "Stamina": 30.54
+    },
+
+    "Malus": {
+      "Temperature": 2.50
+    }
+  },
+  {
+    "Id": "Fossil",
+    "Name": "Fossil",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Fossil.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 5.28,
+      "PeriodicHealing": 1.13,
+      "StaminaRegen": 6.79
+    },
+
+    "Malus": {
+      "Bioinfection": 2.50
+    }
+  },
+  {
+    "Id": "Colophony",
+    "Name": "Colophony",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Colophony.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 2.26,
+      "CarryWeight": 21.87,
+      "HealthRegen": 5.09,
+      "StaminaRegen": 2.45
+    },
+
+    "Malus": {
+      "Bioinfection": 1.25
+    }
+  },
+  {
+    "Id": "WolfTears",
+    "Name": "Wolf Tears",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Wolf Tears.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "ReactBurns": 0.94,
+      "CarryWeight": 11.12,
+      "BulletResistance": 7.73,
+      "Temperature": 4.07,
+      "Stamina": 23.37
+    },
+
+    "Malus": {
+      "Radiation": 0.50
+    }
+  },
+  {
+    "Id": "Prima",
+    "Name": "Prima",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Prima.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Laceration protection": 23.00,
+      "CarryWeight": 23.37,
+      "Bleeding": 1.51
+    },
+
+    "Malus": {
+      "Radiation": 1.25
+    }
+  },
+  {
+    "Id": "Gills",
+    "Name": "Gills",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Gills.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 3.39,
+      "HealthRegen": 5.84,
+      "Bleeding protection": 6.97,
+      "StaminaRegen": 6.03
+    },
+
+    "Malus": {
+      "Radiation": 2.50
+    }
+  },
+  {
+    "Id": "Beryy",
+    "Name": "Berry",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Berry.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 3.39,
+      "HealthRegen": 2.07,
+      "Bleeding": 1.51
+    },
+
+    "Malus": {
+      "Radiation": 1.25
+    }
+  },
+  {
+    "Id": "Cryogen",
+    "Name": "Cryogen",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Cryogen.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "BulletResistance": 10.18,
+      "CarryWeight": 19.42,
+      "Temperature": 5.73,
+      "StaminaRegen": 5.28
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Dark Crystal",
+    "Name": "Dark Crystal",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Dark Crystal.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 4.52,
+      "StaminaRegen": 4.34,
+      "Radiation": 2.41,
+      "Vitality": 3.77
+    },
+
+    "Malus": {
+      "Psy-emission": 0.63
+    }
+  },
+  {
+    "Id": "Stress Fest",
+    "Name": "Stress Fest",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Stress Fest.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 1.79,
+      "RunningSpeed": 1.79,
+      "Heal Effectiveness": 21.87,
+      "CarryWeight": 16.40
+    },
+
+    "Malus": {
+      "Temperature": 1.25,
+      "BulletResistance": 2.46
+    }
+  },
+  {
+    "Id": "Steel Hedgehog",
+    "Name": "Steel Hedgehog",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Steel Hedgehog.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "BulletResistance": 32.80,
+      "Stamina": 36.76,
+      "Heal Effectiveness": 5.65,
+      "Laceration protection": 25.82,
+      "ReactLac": 2.45
+    },
+
+    "Malus": {
+      "Psy-emission": 2.50
+    }
+  },
+  {
+    "Id": "Polyhedron",
+    "Name": "Polyhedron",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Polyhedron.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "StaminaRegen": 8.11,
+      "Stamina": 52.40,
+      "RunningSpeed": 1.41,
+      "MovementSpeed": 1.41
+    },
+
+    "Malus": {
+      "Radiation": 2.50
+    }
+  },
+  {
+    "Id": "Mug",
+    "Name": "Mug",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Mug.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 3.02,
+      "Explosion protection": 32.05,
+      "Bioinfection": 2.41,
+      "HealthRegen": 2.64,
+      "CarryWeight": 7.16
+    },
+
+    "Malus": {
+      "Radiation": 0.63
+    }
+  },
+  {
+    "Id": "Leech",
+    "Name": "Leech",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Leech.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "CarryWeight": 13.20,
+      "Radiation protection": 56.55,
+      "Radiation": 4.07,
+      "ReactLac": 3.02
+    },
+
+    "Malus": {
+      "Vitality": 8.00
+    }
+  },
+  {
+    "Id": "Heel",
+    "Name": "Heel",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Heel.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Heal Effectiveness": 32.80,
+      "Explosion protection": 33.74,
+      "BulletResistance": 9.80,
+      "Temperature": 0.72,
+      "ReactBurns": 2.83,
+      "Laceration protection": 34.31
+    },
+
+    "Malus": {
+      "Frost": 1
+    }
+  },
+  {
+    "Id": "Phlegm",
+    "Name": "Phlegm",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Phelgm.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 0.47,
+      "RunningSpeed": 0.47,
+      "Heal Effectiveness": 16.40,
+      "Bleeding protection": 6.60,
+      "Bleeding": 1.51
+    },
+
+    "Malus": {
+      "Bioinfection": 1.25
+    }
+  },
+  {
+    "Id": "Loop",
+    "Name": "Loop",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Noose.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 3.02,
+      "RunningSpeed": 3.02,
+      "Recoil": 8.86,
+      "Bleeding": 1.89
+    },
+
+    "Malus": {
+      "Radiation": 2.50
+    }
+  },
+  {
+    "Id": "Jelly",
+    "Name": "Jelly",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Jelly.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "CarryWeight": 21.87,
+      "BulletResistance": 29.22,
+      "Laceration protection": 23.00
+    },
+
+    "Malus": {
+      "Bioinfection": 1.25
+    }
+  },
+  {
+    "Id": "Bismuth",
+    "Name": "Bismuth",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Bismuth.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 5.28,
+      "Recoil": 11.50,
+      "Sway": 36.00
+    },
+
+    "Malus": {
+      "Bioinfection": 2.50
+    }
+  },
+  {
+    "Id": "Burr",
+    "Name": "Burr",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Burr.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 23.37,
+      "MovementSpeed": 0.94,
+      "RunningSpeed": 0.94,
+      "Radiation": 4.07,
+      "StaminaRegen": 2.83
+    },
+
+    "Malus": {
+      "Psy-emission": 0.50
+    }
+  },
+  {
+    "Id": "Lollipop",
+    "Name": "Lollipop",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Lollipop.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 23.37,
+      "Laceration protection": 15.46,
+      "Radiation": 4.07,
+      "Vitality": 1.13,
+      "StaminaRegen": 5.28,
+      "ReactLac": 1.13
+    },
+
+    "Malus": {
+      "Bioinfection": 0.50
+    }
+  },
+  {
+    "Id": "Ice Hedgehog",
+    "Name": "Ice Hedgehog",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Ice Hedgehog.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 24.50,
+      "MovementSpeed": 2.54,
+      "RunningSpeed": 2.54,
+      "StaminaRegen": 7.35,
+      "ReactLac": 1.13
+    },
+
+    "Malus": {
+      "Bioinfection": 1.25
+    }
+  },
+  {
+    "Id": "Peg-Top",
+    "Name": "Peg-Top",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Peg-Top.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Laceration protection": 36.57,
+      "Explosion protection": 18.85,
+      "Psy-emission": 7.69,
+      "BulletResistance": 12.82
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Lemna",
+    "Name": "Lemna",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Lemna.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "CarryWeight": 13.20,
+      "Bio protection": 122.53,
+      "Bioinfection": 5.73,
+      "ReactCheBurn": 2.26,
+      "Resistance chemical": 18.28,
+      "HealthRegen": 0.94
+    },
+
+    "Malus": {
+      "Vitality": 16.00
+    }
+  },
+  {
+    "Id": "Gum",
+    "Name": "Gum",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Gum.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Radiation": 5.73,
+      "Temperature": 2.41,
+      "Bleeding": 2.83,
+      "BulletResistance": 4.90,
+      "ReactCheBurn": 2.07,
+      "HealthRegen": 2.83
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Shard",
+    "Name": "Shard",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Shard.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 4.90,
+      "Heal Effectiveness": 17.34,
+      "HealthRegen": 1.32,
+      "StaminaRegen": 6.03
+    },
+
+    "Malus": {
+      "Bioinfection": 2.50
+    }
+  },
+  {
+    "Id": "Spiral",
+    "Name": "Spiral",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Spiral.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 2.54,
+      "RunningSpeed": 2.54,
+      "Heal Effectiveness": 13.57,
+      "CarryWeight": 21.87
+    },
+
+    "Malus": {
+      "Radiation": 1.25,
+      "Vitality": 0.5
+    }
+  },
+  {
+    "Id": "Inkwell",
+    "Name": "Inkwell",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Inkwell.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 5.09,
+      "Laceration protection": 23.00,
+      "ReactLac": 2.26,
+      "Vitality": 3.02
+    },
+
+    "Malus": {
+      "Bioinfection": 1.25
+    }
+  },
+  {
+    "Id": "Helium",
+    "Name": "Helium",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Helium.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 2.83,
+      "RunningSpeed": 2.83,
+      "HealthRegen": 4.15,
+      "Stability": 3.58,
+      "StaminaRegen": 6.03
+    },
+
+    "Malus": {
+      "Bioinfection": 2.50
+    }
+  },
+  {
+    "Id": "Firebird",
+    "Name": "Firebird",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Firebird.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 3.58,
+      "Heal Effectiveness": 21.87,
+      "Bleeding": 1.89,
+      "Bleeding protection": 2.83
+    },
+
+    "Malus": {
+      "Temperature": 1.25
+    }
+  },
+  {
+    "Id": "Hedgehog",
+    "Name": "Hedgehog",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Hedgehog.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "CarryWeight": 13.20,
+      "Radiation protection": 122.53,
+      "Radiation": 5.73,
+      "ReactLac": 1.89,
+      "Stamina": 6.60,
+      "Laceration protection": 18.28
+    },
+
+    "Malus": {
+      "Temperature": 1.25
+    }
+  },
+  {
+    "Id": "Frame",
+    "Name": "Frame",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Frame.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "CarryWeight": 23.37,
+      "StaminaRegen": 5.66,
+      "Radiation": 2.41,
+      "Temperature": 2.41,
+      "Bioinfection": 2.41,
+      "Psy-emission": 2.41
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Atom",
+    "Name": "Atom",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Atom.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 2.64,
+      "StaminaRegen": 8.67,
+      "Radiation": 2.41,
+      "Temperature": 2.41,
+      "Bioinfection": 2.41,
+      "Psy-emission": 2.41,
+      "Bleeding": 1.32
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Sponge",
+    "Name": "Sponge",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Sponge.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Laceration protection": 23.00,
+      "Explosion protection": 24.13,
+      "ReactLac": 1.70,
+      "HealthRegen": 2.07,
+      "CarryWeight": 5.28
+    },
+
+    "Malus": {
+      "Radiation": 1.25
+    }
+  },
+  {
+    "Id": "Shrimp",
+    "Name": "Shrimp",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Shrimp.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "CarryWeight": 27.52,
+      "BulletResistance": 17.91,
+      "Explosion protection": 14.70
+
+    },
+
+    "Malus": {
+      "Psy-emission": 1.25,
+      "Vitality": 0.5
+    }
+  },
+  {
+    "Id": "White Rose",
+    "Name": "White Rose",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/White Rose.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "CarryWeight": 18.47,
+      "Stamina": 19.23,
+      "ReactElec": 1.70,
+      "Psy-emission": 5.73
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Larva",
+    "Name": "Larva",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Larva.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 2.26,
+      "Stamina": 32.80,
+      "Radiation": -0.57,
+      "Heal Effectiveness": 21.87,
+      "Temperature": 2.41
+    },
+
+    "Malus": {
+      "Bioinfection": 0.63
+    }
+  },
+  {
+    "Id": "Veiner",
+    "Name": "Veiner",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Veiner.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "CarryWeight": 21.87,
+      "BulletResistance": 14.33,
+      "StaminaRegen": 3.77,
+      "Psy-emission": 2.41
+    },
+
+    "Malus": {
+      "Radiation": 0.63
+    }
+  },
+  {
+    "Id": "Timber",
+    "Name": "Timber",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Timber.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 2.64,
+      "BulletResistance": 20.36,
+      "StaminaRegen": 10.37,
+      "Radiation": 2.41
+    },
+
+    "Malus": {
+      "Temperature": 0.63
+    }
+  },
+  {
+    "Id": "Dumbbell",
+    "Name": "Dumbbell",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Dumbell.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 1.13,
+      "Heal Effectiveness": 24.69,
+      "Laceration protection": 34.50,
+      "RunningSpeed": 1.41,
+      "MovementSpeed": 1.41,
+      "CarryWeight": 18.47
+    },
+
+    "Malus": {
+      "Radiation": 2.50
+    }
+  },
+  {
+    "Id": "Onion",
+    "Name": "Onion",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Onion.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 27.90,
+      "BulletResistance": 12.44,
+      "Psy-emission": 2.41,
+      "Bleeding protection": 3.96
+    },
+
+    "Malus": {
+      "Radiation": 0.63
+    }
+  },
+  {
+    "Id": "Snail",
+    "Name": "Snail",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Snail.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 31.29,
+      "HealthRegen": 2.64,
+      "Bioinfection": 5.73,
+      "Bleeding": 0.57,
+      "Bleeding protection": 4.34
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Prism",
+    "Name": "Prism",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Prism.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "BulletResistance": 36.57,
+      "Explosion protection": 28.27,
+      "Stability": 4.90,
+      "StaminaRegen": 6.79
+    },
+
+    "Malus": {
+      "Psy-emission": 2.50
+    }
+  },
+  {
+    "Id": "Rose",
+    "Name": "Rose",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Rose.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "BulletResistance": 21.87,
+      "Explosion protection": 16.96,
+      "CarryWeight": 12.25
+    },
+
+    "Malus": {
+      "Psy-emission": 1.25
+    }
+  },
+  {
+    "Id": "Radiator",
+    "Name": "Radiator",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Radiator.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 1.32,
+      "RunningSpeed": 1.32,
+      "Temperature": 5.73,
+      "Psy-emission": 2.41,
+      "Burning": 0.75,
+      "ReactBurns": 1.51
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Bracelet",
+    "Name": "Bracelet",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Bracelet.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 3.02,
+      "RunningSpeed": 3.02,
+      "StaminaRegen": 9.05,
+      "Stamina": 30.54,
+      "Vitality": 0.94
+    },
+
+    "Malus": {
+      "Psy-emission": 2.50
+    }
+  },
+  {
+    "Id": "Swamp Rot",
+    "Name": "Swamp Rot",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Swamp Rot.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "StaminaRegen": 6.03,
+      "Heal Effectiveness": 9.05,
+      "Bioinfection": 5.73,
+      "ReactCheBurn": 1.70,
+      "Vitality": 0.57
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Scallop",
+    "Name": "Scallop",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Scallop.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "BulletResistance": 25.45,
+      "Explosion protection": 19.60,
+      "Bleeding": 1.70
+    },
+
+    "Malus": {
+      "Radiation": 1.25
+    }
+  },
+  {
+    "Id": "Frost",
+    "Name": "Frost",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Frost.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Heal Effectiveness": 11.69,
+      "Laceration protection": 32.80,
+      "Temperature": 0.36,
+      "ReactLac": 1.70,
+      "Stamina": 18.28,
+      "BulletResistance": 4.90
+    },
+
+    "Malus": {
+      "Frost": 0.50
+    }
+  },
+  {
+    "Id": "EyeStorm",
+    "Name": "Eye of the Storm",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Eye of the Storm.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 1.88,
+      "RunningSpeed": 1.88,
+      "CarryWeight": 18.47,
+      "Thermal protection": 103.68,
+      "Bio protection": 103.68,
+      "Temperature": 4.07,
+      "Bioinfection": 4.07
+    },
+
+    "Malus": {
+      "Vitality": 14.80
+    }
+  },
+  {
+    "Id": "Sticky",
+    "Name": "Sticky Burr",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Sticky Burr.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 27.14,
+      "MovementSpeed": 1.04,
+      "RunningSpeed": 1.04,
+      "Radiation": 5.73
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Kettlebell",
+    "Name": "Kettlebell",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Kettlebell.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "CarryWeight": 13.20,
+      "Thermal protection": 122.53,
+      "Temperature": 5.73,
+      "ReactBurns": 1.51,
+      "Resistance fire": 18.28,
+      "MovementSpeed": 0.38
+    },
+
+    "Malus": {
+      "Vitality": 16.00
+    }
+  },
+  {
+    "Id": "Wicked Hedgehog",
+    "Name": "Wicked Hedgehog",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Wicked Hedgehog.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 35.06,
+      "Radiation": 2.41,
+      "Temperature": 2.41,
+      "ReactLac": 1.69,
+      "Bioinfection": 2.41,
+      "MovementSpeed": 1.32,
+      "RunningSpeed": 1.32,
+      "Psy-emission": 2.41
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Lard",
+    "Name": "Lard",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Lard.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 3.77,
+      "Vitality": 0.75,
+      "Heal Effectiveness": 11.69,
+      "Stamina": 18.28
+    },
+
+    "Malus": {
+      "Radiation": 1.25
+    }
+  },
+  {
+    "Id": "Embryo",
+    "Name": "Embryo",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Embryo.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "RunningSpeed": 0.66,
+      "StaminaRegen": 3.77,
+      "Bioinfection": 4.07,
+      "Bleeding": 1.88,
+      "ReactCheBurn": 1.32,
+      "MovementSpeed": 0.66
+    },
+
+    "Malus": {
+      "Radiation": 0.5
+    }
+  },
+  {
+    "Id": "Rime",
+    "Name": "Rime",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Rime.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "BulletResistance": 25.45,
+      "Laceration protection": 26.96,
+      "Temperature": 0.36,
+      "Explosion protection": 14.70
+    },
+
+    "Malus": {
+      "Frost": 0.5
+    }
+  },
+  {
+    "Id": "Whirlwind",
+    "Name": "Whirlwind",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Whirlwind.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 2.83,
+      "RunningSpeed": 2.83,
+      "Resistance electricity": 34.50,
+      "Temperature": 0.36,
+      "ReactBurns": 2.07,
+      "Burning": 0.57
+    },
+
+    "Malus": {
+      "Frost": 0.5
+    }
+  },
+  {
+    "Id": "Hoop",
+    "Name": "Hoop",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Hoop.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 5.84,
+      "BulletResistance": 23.00,
+      "Stamina": 27.52
+    },
+
+    "Malus": {
+      "Psy-emission": 2.50
+    }
+  },
+  {
+    "Id": "Sun",
+    "Name": "Sun",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Sun.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 4.90,
+      "HealthRegen": 4.15,
+      "ReactBurns": 2.07,
+      "Bleeding protection": 7.35
+    },
+
+    "Malus": {
+      "Temperature": 2.50
+    }
+  },
+  {
+    "Id": "Viburnum",
+    "Name": "Viburnum Branch",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Viburnum Branch.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 3.77,
+      "Heal Effectiveness": 27.52,
+      "Stamina": 30.54,
+      "Bleeding": 0.75
+    },
+
+    "Malus": {
+      "Radiation": 2.5
+    }
+  },
+  {
+    "Id": "Fahrenheit",
+    "Name": "Fahrenheit",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Fahrenheit.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "BulletResistance": 23.37,
+      "Temperature": 2.41,
+      "Stamina": 26.20,
+      "ReactLac": 1.89,
+      "HealthRegen": 2.26
+    },
+
+    "Malus": {
+      "Frost": 0.5
+    }
+  },
+  {
+    "Id": "Proto-Onion",
+    "Name": "Proto-Onion",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Proto-Onion.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "StaminaRegen": 6.79,
+      "Heal Effectiveness": 10.37,
+      "Radiation": 5.73,
+      "HealthRegen": 1.89
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Candlelight",
+    "Name": "Candlelight",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Candlelight.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 2.26,
+      "StaminaRegen": 6.03,
+      "Temperature": 5.73,
+      "BulletResistance": 3.96
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Heart",
+    "Name": "Heart",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Heart.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 5.09,
+      "StaminaRegen": 6.22,
+      "Heal Effectiveness": 11.88,
+      "PeriodicHealing": 0.38
+    },
+
+    "Malus": {
+      "Radiation": 1.25
+    }
+  },
+  {
+    "Id": "Rattle",
+    "Name": "Rattle",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Rattle.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 35.06,
+      "MovementSpeed": 1.32,
+      "RunningSpeed": 1.32,
+      "StaminaRegen": 4.15
+    },
+
+    "Malus": {
+      "Temperature": 1.25
+    }
+  },
+  {
+    "Id": "Amberite",
+    "Name": "Amberite",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Amberite.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "CarryWeight": 28.27,
+      "MovementSpeed": 1.13,
+      "RunningSpeed": 1.13,
+      "StaminaRegen": 6.60,
+      "Temperature": 2.41
+    },
+
+    "Malus": {
+      "Radiation": 0.63
+    }
+  },
+  {
+    "Id": "Golden",
+    "Name": "Golden Prima",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Golden Prima.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "CarryWeight": 31.29,
+      "MovementSpeed": 1.79,
+      "RunningSpeed": 1.79,
+      "StaminaRegen": 6.60,
+      "Stamina": 24.50
+    },
+
+    "Malus": {
+      "Radiation": 1.25
+    }
+  },
+  {
+    "Id": "Red",
+    "Name": "Red Crystal",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Red Crystal.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Resistance fire": 13.76,
+      "ReactBurns": 1.70,
+      "Temperature": 4.07,
+      "Thermal protection": 56.55,
+      "Stamina": 24.50
+    },
+
+    "Malus": {
+      "Vitality": 8.00
+    }
+  },
+  {
+    "Id": "Tallow",
+    "Name": "Tallow",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Tallow.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 0.57,
+      "RunningSpeed": 0.57,
+      "Temperature": 2.41,
+      "Healing Effectiveness": 21.87,
+      "HealthRegen": 3.58,  
+      "Explosion Protection": 56.55,
+      "Stamina": 24.50
+    },
+
+    "Malus": {
+      "Radiation": 1.25
+    }
+  },
+  {
+    "Id": "Spectral",
+    "Name": "Spectral Crystal",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Spectral Crystal.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Resistance electricity": 13.76,
+      "ReactElec": 1.70,
+      "Psy-emission": 4.07,
+      "Psy protection": 56.55,
+      "StaminaRegen": 4.34
+    },
+
+    "Malus": {
+      "Vitality": 8.00
+    }
+  },
+  {
+    "Id": "Disintegrator",
+    "Name": "Disintegrator",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Disintegrator.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 31.29,
+      "StaminaRegen": 4.90,
+      "ReactElec": 1.89,
+      "RunningSpeed": 0.85,
+      "MovementSpeed": 0.85,
+      "Psy-emission": 5.73
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Transformer",
+    "Name": "Transformer",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Transformer.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 35.06,
+      "CarryWeight": 16.40,
+      "Bioinfection": 2.41,
+      "Psy-emission": 5.73,
+      "ReactElec": 2.07
+    },
+
+    "Malus": {
+    }
+  },
+  {
+    "Id": "Bismuth",
+    "Name": "Bismuth",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Bismuth.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 5.84,
+      "Recoil": 11.12,
+      "Sway": 11.50
+    },
+
+    "Malus": {
+      "Bioinfection": 2.50
+    }
+  },
+  {
+    "Id": "Comet",
+    "Name": "Comet",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Comet.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 40.72,
+      "MovementSpeed": 1.51,
+      "RunningSpeed": 1.51,
+      "StaminaRegen": 4.71,
+      "CarryWeight": 6.22
+    },
+
+    "Malus": {
+      "Temperature": 1.25
+    }
+  },
+  {
+    "Id": "Opal",
+    "Name": "Opal",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Opal.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 54.29,
+      "BulletResistance": 48.63,
+      "Temperature": 0.72,
+      "Stability": 12.25
+    },
+
+    "Malus": {
+      "Vitality": 2.90,
+      "Frost": 1.00
+    }
+  },
+  {
+    "Id": "Snake",
+    "Name": "Snake Eye",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Snake Eye.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 4.90,
+      "MovementSpeed": 1.88,
+      "RunningSpeed": 1.89,
+      "Stamina": 27.52
+    },
+
+    "Malus": {
+      "Psy-emission": 2.50,
+      "Heal Effectiveness": 4.50
+    }
+  },
+  {
+    "Id": "Leaded",
+    "Name": "Leaded Glass",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Leaded Glass.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "HealthRegen": 2.66,
+      "Radiation": 2.41,
+      "Temperature": 0.36,
+      "Psy-emission": 2.41,
+      "Burning": 0.57,
+      "ReactBurns": 0.94,
+      "Vitality": 1.13
+    },
+
+    "Malus": {
+      "Frost": 0.50
+    }
+  },
+  {
+    "Id": "Retina",
+    "Name": "Retina",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Retina.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 2.54,
+      "RunningSpeed": 2.54,
+      "StaminaRegen": 7.35,
+      "Bioinfection": 2.41,
+      "Bleeding": 1.89
+    },
+
+    "Malus": {
+      "Psy-emission": 1.25,
+      "ReactBurns": 4.90
+    }
+  },
+  {
+    "Id": "Raisin",
+    "Name": "Raisin",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Raisin.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 4.05,
+      "RunningSpeed": 4.05,
+      "StaminaRegen": 9.05,
+      "Stamina": 54.29,
+      "Stability": 4.90
+    },
+
+    "Malus": {
+      "Vitality": 2.70,
+      "Temperature": 2.50
+    }
+  },
+  {
+    "Id": "DarkVib",
+    "Name": "Dark Viburnum",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Dark Viburnum.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 2.17,
+      "RunningSpeed": 2.17,
+      "StaminaRegen": 12.06,
+      "HealthRegen": 8.29
+    },
+
+    "Malus": {
+      "Recoil": 7.60,
+      "Psy-emission": 2.50
+    }
+  },
+  {
+    "Id": "Crystal",
+    "Name": "Crystal of Inside Out",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Crystal of Inside Out.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 32.80,
+      "CarryWeight": 31.29,
+      "Radiation": 2.41,
+      "StaminaRegen": 5.47
+    },
+
+    "Malus": {
+      "Bioinfection": 1.25
+    }
+  },
+  {
+    "Id": "Bubblegum",
+    "Name": "Bubblegum",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Bubblegum.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "BulletResistance": 48.63,
+      "Explosion protection": 37.51,
+      "Laceration protection": 38.08,
+      "ReactLac": 3.58
+    },
+
+    "Malus": {
+      "MovementSpeed": 1.50,
+      "RunningSpeed": 1.50,
+      "Temperature": 2.50
+    }
+  },
+  {
+    "Id": "Chicken",
+    "Name": "Chicken God",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Chicken God.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 4.34,
+      "CarryWeight": 21.87,
+      "Temperature": 0.36,
+      "ReactElec": 1.89,
+      "ReactLac": 1.89,
+      "ReactBurns": 1.89,
+      "ReactCheBurn": 1.89,
+      "StaminaRegen": 5.47
+    },
+
+    "Malus": {
+      "Frost": 0.50
+    }
+  },
+  {
+    "Id": "Ilyich",
+    "Name": "Ilyich Lamp",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Ilyich Lamp.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+
+      "CarryWeight": 17.72,
+      "Psy protection": 122.53,
+      "Psy-emission": 5.73,
+      "ReactElec": 2.26,
+      "Resistance electricity": 18.28
+    },
+
+    "Malus": {
+      "Vitality": 16.00
+    }
+  },
+  {
+    "Id": "Tiny key",
+    "Name": "Tiny key",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Tiny key.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Recoil": 15.08,
+      "Sway": 21.11,
+      "BulletResistance": 23.00
+    },
+
+    "Malus": {
+      "Radiation": 2.50
+    }
+  },
+  {
+    "Id": "Mirror",
+    "Name": "Mirror",
+    "IsCounter": true,
+    "IconPath": "Icons/Artos/Mirror.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 1.89,
+      "RunningSpeed": 1.89,
+      "CarryWeight": 18.47,
+      "Radiation proctection": 122.53,
+      "Psy proctection": 122.53,
+      "Radiation": 4.07,
+      "Psy-emission": 4.07
+    },
+
+    "Malus": {
+      "Vitality": 14.80
+    }
+  },
+  {
+    "Id": "Battery",
+    "Name": "Battery",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Battery.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 28.65,
+      "MovementSpeed": 2.17,
+      "RunningSpeed": 2.17,
+      "ReactElec": 2.45,
+      "Resistance electricity": 20.17
+    },
+
+    "Malus": {
+      "Radiation": 1.25
+    }
+  },
+  {
+    "Id": "Inside",
+    "Name": "Inside",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Inside Out Rose.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "BulletResistance": 30.73,
+      "Stability": 21.11,
+      "StaminaRegen": 8.11
+    },
+
+    "Malus": {
+      "Heal Effectiveness": 17.00,
+      "Bioinfection": 2.50
+    }
+  },
+  {
+    "Id": "Egg",
+    "Name": "Egg",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Egg.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Stamina": 48.82,
+      "CarryWeight": 46.75,
+      "Bleeding protection": 9.61
+    },
+
+    "Malus": {
+      "Radiation": 2.50
+    }
+  },
+  {
+    "Id": "Link",
+    "Name": "Link",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Link.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "Vitality": 5.28,
+      "MovementSpeed": 0.75,
+      "RunningSpeed": 0.75,
+      "CarryWeight": 27.52,
+      "HealthRegen": 3.39
+    },
+
+    "Malus": {
+      "Temperature": 2.50
+    }
+  },
+  {
+    "Id": "Flicker",
+    "Name": "Flicker",
+    "IsCounter": false,
+    "IconPath": "Icons/Artos/Flicker.png",
+    "Rarity": "Rare",
+
+    "Bonus": {
+      "MovementSpeed": 2.54,
+      "RunningSpeed": 2.54,
+      "HealthRegen": 4.52,
+      "ReactElec": 2.64,
+      "Resistance electricity": 23.00
+    },
+
+    "Malus": {
+      "Psy-emission": 1.25
+    }
+  }
+]
